@@ -416,111 +416,171 @@ table.fr-t td .s { display:block; font-size:11px; color:var(--fr-mute); margin-t
 }
 
 /* ── 리서치북 ── */
-.rb-range { display:grid; grid-template-columns:150px 1fr 120px; gap:10px 14px; align-items:center; }
-.rb-range .l { font-size:12.5px; font-weight:700; color:var(--fr-ink); }
-.rb-range .l small { display:block; font-size:11px; font-weight:400; color:var(--fr-mute); }
+table.fr-t td { font-size:14px; }
+.fr-callout { font-size:14px; }
+:root { --fr-on-dark:rgba(255,255,255,0.94); --fr-on-dark2:rgba(255,255,255,0.70); --fr-dark-line:rgba(255,255,255,0.14); }
+.container .note { font-size:12px; color:var(--fr-mute); font-weight:400; }
+.fr-ref { font-size:9.5px; font-weight:600; color:var(--fr-mute); background:none; padding:0 1px; margin-left:2px; vertical-align:super; line-height:0; }
+.sc .l, .sc .d { font-size:12px; letter-spacing:0; }
+.fr-src { font-size:12.5px; }
+.rb-part { display:grid; grid-template-columns:auto 1fr; gap:2px 16px; align-items:baseline; margin:40px 0 16px; padding-top:16px; border-top:2px solid var(--fr-ink); }
+.rb-part .pn { font-size:13px; font-weight:800; color:var(--fr-deep); font-variant-numeric:tabular-nums; }
+.rb-part .pt { font-size:24px; font-weight:800; color:var(--fr-ink); letter-spacing:-0.02em; line-height:1.3; }
+.rb-part .pd { grid-column:2 / 3; font-size:14px; color:var(--fr-ink2); }
+.rb-range { display:grid; grid-template-columns:160px 1fr 124px; gap:10px 14px; align-items:center; }
+.rb-range .l { font-size:13.5px; font-weight:700; color:var(--fr-ink); }
+.rb-range .l small { display:block; font-size:12px; font-weight:400; color:var(--fr-mute); }
 .rb-range .t { position:relative; height:22px; background:var(--fr-track); border-radius:4px; }
 .rb-range .t i { position:absolute; top:4px; height:14px; background:var(--fr-accent); border-radius:3px; min-width:6px; }
 .rb-range .t i.p { background:var(--fr-blue); }
-.rb-range .v { font-size:12px; font-weight:800; color:var(--fr-ink); font-variant-numeric:tabular-nums; white-space:nowrap; }
+.rb-range .v { font-size:13px; font-weight:800; color:var(--fr-ink); font-variant-numeric:tabular-nums; white-space:nowrap; }
 .rb-axis { position:relative; height:18px; grid-column:2 / 3; }
-.rb-axis span { position:absolute; transform:translateX(-50%); font-size:10.5px; color:var(--fr-mute); }
-.rb-hbars { display:grid; grid-template-columns:150px 1fr 70px; gap:7px 12px; align-items:center; }
-.rb-hbars .l { font-size:12.5px; color:var(--fr-ink2); }
+.rb-axis span { position:absolute; transform:translateX(-50%); font-size:11.5px; color:var(--fr-mute); }
+.rb-hbars { display:grid; grid-template-columns:168px 1fr 76px; gap:8px 12px; align-items:center; }
+.rb-hbars .l { font-size:13.5px; color:var(--fr-ink2); }
 .rb-hbars .t { height:14px; background:var(--fr-track); border-radius:3px; overflow:hidden; }
 .rb-hbars .t i { display:block; height:100%; background:var(--fr-accent); border-radius:3px; }
 .rb-hbars .t i.g { background:var(--fr-mute); }
-.rb-hbars .v { font-size:12px; font-weight:800; color:var(--fr-ink); font-variant-numeric:tabular-nums; text-align:right; }
+.rb-hbars .v { font-size:13px; font-weight:800; color:var(--fr-ink); font-variant-numeric:tabular-nums; text-align:right; }
 .rb-hbars .v small { font-weight:400; color:var(--fr-mute); }
+.rb-facts { display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-top:16px; }
+.rb-facts > div { border-top:2px solid var(--fr-line); padding-top:8px; }
+.rb-facts .k { font-size:12.5px; color:var(--fr-mute); }
+.rb-facts .v { font-size:20px; font-weight:800; color:var(--fr-ink); font-variant-numeric:tabular-nums; }
+.rb-facts .v small { font-size:13px; font-weight:400; color:var(--fr-mute); margin-left:3px; }
 .rb-ads { display:grid; grid-template-columns:repeat(4, minmax(0,1fr)); gap:14px; }
 .rb-ad { border:1px solid var(--fr-line); border-radius:8px; overflow:hidden; background:var(--fr-paper); min-width:0; }
 .rb-ad .im { aspect-ratio:1 / 1; background:var(--fr-soft); display:flex; align-items:center; justify-content:center; }
 .rb-ad .im img { width:100%; height:100%; object-fit:contain; display:block; }
 .rb-ad .b { padding:10px 12px 12px; }
-.rb-ad .n { font-size:12.5px; font-weight:800; color:var(--fr-ink); }
+.rb-ad .n { font-size:13.5px; font-weight:800; color:var(--fr-ink); }
 .rb-ad .n small { font-weight:400; color:var(--fr-mute); margin-left:4px; }
-.rb-ad .h { font-size:11.5px; color:var(--fr-ink2); line-height:1.5; margin-top:4px; }
-.rb-cat { font-size:11px; font-weight:800; color:var(--fr-mute); margin:4px 0 8px; }
+.rb-ad .h { font-size:13px; color:var(--fr-ink2); line-height:1.5; margin-top:4px; }
 .rb-flow { display:grid; grid-template-columns:repeat(7, minmax(0,1fr)); gap:0 6px; align-items:start; }
 .rb-flow .fs { min-width:0; }
 .rb-flow .pair { grid-column:span 2; }
 .rb-flow .sts { display:grid; grid-template-columns:1fr 1fr; gap:6px; }
-.rb-flow .st { display:block; white-space:normal; letter-spacing:0; background:var(--fr-ink); color:var(--fr-paper); font-size:12px; font-weight:800; text-align:center; padding:10px 4px; border-radius:6px; margin-bottom:8px; }
-.rb-flow .st.end { background:var(--fr-accent); }
+.rb-flow .st { display:block; white-space:normal; letter-spacing:0; background:var(--fr-ink); color:var(--fr-paper); font-size:13px; font-weight:800; text-align:center; padding:10px 4px; border-radius:6px; margin-bottom:8px; }
+.rb-flow .st.end { background:var(--fr-ink); }
 .rb-flow .lk { border-top:2px solid var(--fr-accent); padding-top:8px; min-width:0; }
-.rb-flow .lk .t, .rb-flow .brk .t { font-size:11.5px; font-weight:800; color:var(--fr-deep); margin-bottom:3px; }
-.rb-flow .lk .d, .rb-flow .brk .d { font-size:11.5px; color:var(--fr-ink2); line-height:1.5; }
+.rb-flow .lk .t, .rb-flow .brk .t { font-size:13px; font-weight:800; color:var(--fr-deep); margin-bottom:3px; }
+.rb-flow .lk .d, .rb-flow .brk .d { font-size:12.5px; color:var(--fr-ink2); line-height:1.5; }
 .rb-flow .lk + .lk { margin-top:10px; }
-.rb-flow .brk { border:1px dashed var(--fr-mute); border-top:2px solid var(--fr-ink2); border-radius:0 0 6px 6px; background:var(--fr-soft); padding:8px 10px; }
-.rb-flow .brk .t { color:var(--fr-ink); }
-.rb-map { display:grid; grid-template-columns:90px 1fr 1fr; grid-template-rows:auto 1fr 1fr; gap:6px; }
-.rb-map .ax { font-size:11px; font-weight:800; color:var(--fr-mute); display:flex; align-items:center; justify-content:center; text-align:center; }
-.rb-map .cell { border:1px solid var(--fr-line); border-radius:8px; padding:12px; background:var(--fr-paper); min-height:96px; }
+.rb-flow .brk { border:1px solid var(--fr-accent); border-top:3px solid var(--fr-accent); border-radius:0 0 6px 6px; background:var(--fr-tint); padding:10px 12px; }
+.rb-flow .brk .t { color:var(--fr-deep); font-size:14px; }
+.rb-map { display:grid; grid-template-columns:90px 1fr 1fr; grid-template-rows:auto auto auto; gap:6px; }
+.rb-map .ax { font-size:12px; font-weight:800; color:var(--fr-mute); display:flex; align-items:center; justify-content:center; text-align:center; }
+.rb-map .cell { border:1px solid var(--fr-line); border-radius:8px; padding:14px 16px; background:var(--fr-paper); }
+.rb-map .cell .qv { display:none; font-size:12px; font-weight:700; color:var(--fr-mute); margin-bottom:4px; }
+.rb-map .cell .ct { font-size:14px; color:var(--fr-ink); }
+.rb-map .cell.hi .ct { color:var(--fr-deep); }
 .rb-map .cell.hi { background:var(--fr-tint); border-color:var(--fr-dark-soft); }
-.rb-map .cell .ct { font-size:11px; font-weight:800; color:var(--fr-mute); margin-bottom:6px; }
-.rb-map .chip { display:inline-block; font-size:11.5px; font-weight:700; color:var(--fr-ink); background:var(--fr-track); border-radius:4px; padding:3px 8px; margin:0 4px 6px 0; }
+.rb-map .cell .ct { font-size:12px; font-weight:800; color:var(--fr-mute); margin-bottom:6px; }
+.rb-map .chip { display:inline-block; font-size:13px; font-weight:700; color:var(--fr-ink); background:var(--fr-track); border-radius:4px; padding:3px 8px; margin:0 4px 6px 0; }
 .rb-map .chip small { font-weight:400; color:var(--fr-mute); margin-left:4px; }
-.rb-map .cv { font-size:11.5px; color:var(--fr-ink2); line-height:1.5; margin-top:2px; }
+.rb-map .cv { font-size:13px; color:var(--fr-ink2); line-height:1.5; margin-top:2px; }
 .rb-voc { display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); gap:12px; }
 .rb-voc .g { border-top:2px solid var(--fr-ink); padding-top:10px; min-width:0; }
-.rb-voc .g .gt { font-size:12.5px; font-weight:800; color:var(--fr-ink); margin-bottom:8px; }
-.rb-voc .q { font-size:12px; color:var(--fr-ink2); line-height:1.6; background:var(--fr-soft); border-radius:6px; padding:9px 11px; margin-bottom:8px; }
-.rb-voc .q .m { display:block; font-size:10.5px; color:var(--fr-mute); margin-top:4px; }
-.rb-law { display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); gap:12px; }
+.rb-voc .g .gt { font-size:14px; font-weight:800; color:var(--fr-ink); margin-bottom:8px; }
+.rb-voc .q { font-size:13.5px; color:var(--fr-ink2); line-height:1.6; background:var(--fr-soft); border-radius:6px; padding:9px 11px; margin-bottom:8px; }
+.rb-voc .q .m { display:block; font-size:12px; color:var(--fr-mute); margin-top:4px; }
+.rb-law { display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:12px; }
 .rb-law > div { border:1px solid var(--fr-line); border-radius:8px; padding:14px; background:var(--fr-paper); min-width:0; }
-.rb-law .lt { font-size:12.5px; font-weight:800; color:var(--fr-ink); }
-.rb-law .lt small { display:block; font-size:11px; font-weight:400; color:var(--fr-mute); margin-top:2px; }
+.rb-law .lt { font-size:14px; font-weight:800; color:var(--fr-ink); }
+.rb-law .lt small { display:block; font-size:12px; font-weight:400; color:var(--fr-mute); margin-top:2px; }
 .rb-law ul { margin:8px 0 0; padding-left:16px; }
-.rb-law li { font-size:11.5px; color:var(--fr-ink2); line-height:1.55; margin-bottom:4px; }
-.rb-law .pen { margin-top:10px; font-size:11.5px; font-weight:800; color:var(--fr-deep); }
-.rb-chg { display:grid; grid-template-columns:86px 1fr; gap:0; border-top:2px solid var(--fr-line); }
-.rb-chg > div { padding:10px 0; border-bottom:1px solid var(--fr-line); font-size:12.5px; line-height:1.55; color:var(--fr-ink2); }
-.rb-chg .dt { font-weight:800; color:var(--fr-ink); font-variant-numeric:tabular-nums; }
+.rb-law li { font-size:13px; color:var(--fr-ink2); line-height:1.55; margin-bottom:4px; }
+.rb-law .pen { margin-top:10px; font-size:13px; font-weight:800; color:var(--fr-deep); }
+table.fr-t td.hi { background:var(--fr-tint); color:var(--fr-ink); font-weight:700; }
+.rb-spec { display:grid; grid-template-columns:1fr 1fr; gap:24px; align-items:start; }
+.rb-spec .sh { font-size:14px; font-weight:800; color:var(--fr-ink); margin-bottom:8px; }
+.rb-spec .sh small { font-weight:400; color:var(--fr-mute); margin-left:6px; }
+.rb-spec dl { display:grid; grid-template-columns:150px 1fr; margin:0; border-top:2px solid var(--fr-ink); }
+.rb-spec dt, .rb-spec dd { margin:0; padding:10px 0; border-bottom:1px solid var(--fr-line); font-size:14px; line-height:1.55; }
+.rb-spec dt { font-weight:800; color:var(--fr-ink); padding-right:10px; }
+.rb-spec dd { color:var(--fr-ink2); }
+.rb-spec dd b { color:var(--fr-ink); }
 .rb-ins-h, .rb-ins { display:grid; grid-template-columns:40px minmax(0,1.35fr) minmax(0,1fr); }
 .rb-ins-h { border-bottom:2px solid var(--fr-ink); }
-.rb-ins-h span { font-size:11px; font-weight:700; color:var(--fr-mute); padding:0 8px 8px; }
+.rb-ins-h span { font-size:12px; font-weight:700; color:var(--fr-mute); padding:0 8px 8px; }
 .rb-ins-h span:first-child { grid-column:1 / 3; padding-left:48px; }
 .rb-ins > div { padding:12px 8px; border-bottom:1px solid var(--fr-line); min-width:0; }
-.rb-ins .no { font-size:13px; font-weight:900; color:var(--fr-accent); font-variant-numeric:tabular-nums; }
-.rb-ins .it { font-size:13.5px; font-weight:800; color:var(--fr-ink); line-height:1.45; }
-.rb-ins .ev { font-size:11.5px; color:var(--fr-mute); line-height:1.5; margin-top:2px; }
-.rb-ins .so { font-size:12.5px; color:var(--fr-ink); line-height:1.55; }
+.rb-ins .no { font-size:14px; font-weight:900; color:var(--fr-accent); font-variant-numeric:tabular-nums; }
+.rb-ins .it { font-size:15px; font-weight:800; color:var(--fr-ink); line-height:1.45; }
+.rb-ins .ev { font-size:13px; color:var(--fr-mute); line-height:1.5; margin-top:2px; }
+.rb-ins .so { font-size:14px; color:var(--fr-ink); line-height:1.55; }
 .rb-ins .so::before { content:'→ '; color:var(--fr-accent); font-weight:800; }
 .rb-gate { display:grid; grid-template-columns:44px 170px 1fr; border-top:2px solid var(--fr-ink); }
-.rb-gate > div { padding:11px 8px; border-bottom:1px solid var(--fr-line); font-size:12.5px; line-height:1.55; }
+.rb-gate > div { padding:11px 8px; border-bottom:1px solid var(--fr-line); font-size:14px; line-height:1.55; }
 .rb-gate .id { font-weight:900; color:var(--fr-accent); font-variant-numeric:tabular-nums; }
 .rb-gate .q { font-weight:800; color:var(--fr-ink); }
 .rb-gate .o { color:var(--fr-ink2); }
 .rb-gate .o b { color:var(--fr-ink); }
-.rb-fair { display:grid; grid-template-columns:repeat(5, minmax(0,1fr)); gap:8px; }
 .rb-steps { display:grid; grid-template-columns:repeat(var(--n), minmax(0,1fr)); gap:8px; }
 .rb-steps > div { border-top:2px solid var(--fr-accent); padding-top:8px; min-width:0; }
-.rb-steps .d { font-size:12px; font-weight:800; color:var(--fr-ink); font-variant-numeric:tabular-nums; }
-.rb-steps .n { font-size:11.5px; color:var(--fr-ink2); line-height:1.5; margin-top:2px; }
+.rb-steps .d { font-size:13px; font-weight:800; color:var(--fr-ink); font-variant-numeric:tabular-nums; }
+.rb-steps .n { font-size:13px; color:var(--fr-ink2); line-height:1.5; margin-top:2px; }
+.rb-fair { display:grid; grid-template-columns:repeat(5, minmax(0,1fr)); gap:8px; }
 .rb-fair > div { border-top:2px solid var(--fr-line); padding-top:8px; min-width:0; }
 .rb-fair > div.on { border-top-color:var(--fr-accent); }
-.rb-fair .d { font-size:12px; font-weight:800; color:var(--fr-ink); font-variant-numeric:tabular-nums; }
-.rb-fair .n { font-size:11.5px; color:var(--fr-ink2); line-height:1.5; margin-top:2px; }
-.rb-fair .p { font-size:11px; color:var(--fr-mute); margin-top:2px; }
+.rb-fair .d { font-size:13px; font-weight:800; color:var(--fr-ink); font-variant-numeric:tabular-nums; }
+.rb-fair .n { font-size:13px; color:var(--fr-ink2); line-height:1.5; margin-top:2px; }
+.rb-fair .p { font-size:12px; color:var(--fr-mute); margin-top:2px; }
+.rb-sum { display:grid; grid-template-columns:28px minmax(0,1fr) 24px minmax(0,1fr); margin-top:6px; }
+.rb-sum .h { font-size:12px; font-weight:700; color:var(--fr-dark-soft); padding:0 0 8px; border-bottom:1px solid var(--fr-dark-line); }
+.rb-sum .h.l { grid-column:1 / 3; padding-left:28px; }
+.rb-sum .h.r { grid-column:3 / 5; padding-left:24px; }
+.rb-sum > div:not(.h) { padding:11px 0; border-bottom:1px solid var(--fr-dark-line); min-width:0; }
+.rb-sum .no { font-size:13px; font-weight:800; color:var(--fr-dark-soft); font-variant-numeric:tabular-nums; }
+.rb-sum .now b { display:block; font-size:14.5px; font-weight:700; color:var(--fr-on-dark); line-height:1.45; }
+.rb-sum .now small { display:block; font-size:12.5px; color:var(--fr-on-dark2); line-height:1.5; margin-top:2px; }
+.rb-sum .ar { font-size:14px; font-weight:800; color:var(--fr-accent); }
+.rb-sum .to { font-size:14.5px; font-weight:700; color:var(--fr-dark-soft); line-height:1.5; }
+.rb-line { font-size:14px; color:var(--fr-ink2); line-height:1.6; margin-top:14px; }
+.rb-line b { color:var(--fr-ink); }
+.rb-cafe .rb-hbars .t i { background:var(--fr-mute); }
 @media (max-width:768px) {
-  .rb-range { grid-template-columns:96px 1fr 76px; gap:8px; }
-  .rb-hbars { grid-template-columns:104px 1fr 56px; }
+  .rb-part .pt { font-size:20px; }
+  .rb-sum { grid-template-columns:24px minmax(0,1fr); }
+  .rb-sum .h { display:none; }
+  .rb-sum .ar { display:none; }
+  .rb-sum .now { border-bottom:0 !important; padding-bottom:2px !important; }
+  .rb-sum .to { grid-column:2 / 3; padding-top:0 !important; }
+  .rb-sum .to::before { content:'→ '; color:var(--fr-accent); }
+  .rb-sum .no { border-bottom:0 !important; }
+  .rb-map { grid-template-columns:1fr; }
+  .rb-map .ax { display:none; }
+  .rb-map .cell .qv { display:block; }
+  .rb-flow .st, .rb-flow .st.end { background:none; color:var(--fr-ink); border-left:3px solid var(--fr-ink); border-radius:0; text-align:left; padding:2px 10px; margin-bottom:6px; }
+  .rb-law { grid-template-columns:1fr; }
+  .rb-range { grid-template-columns:100px 1fr 80px; gap:8px; }
+  .rb-axis span.mn { display:none; }
+  .rb-hbars { grid-template-columns:116px 1fr 60px; }
   .rb-ads { grid-template-columns:1fr 1fr; }
   .rb-flow { grid-template-columns:1fr; gap:10px; }
   .rb-flow .pair { grid-column:auto; }
   .rb-flow .st { text-align:left; padding:8px 12px; }
   .rb-steps { grid-template-columns:1fr 1fr; }
+  .rb-spec { grid-template-columns:1fr; }
+  .rb-spec dl { grid-template-columns:110px 1fr; }
   .rb-ins-h { display:none; }
   .rb-ins { grid-template-columns:32px minmax(0,1fr); }
   .rb-ins .so { grid-column:2 / 3; padding-top:0; }
   .rb-ins .tx, .rb-ins .no { border-bottom:0; }
-  .rb-map { grid-template-columns:56px 1fr 1fr; }
-  .rb-voc, .rb-law { grid-template-columns:1fr; }
+  .rb-voc { grid-template-columns:1fr; }
   .rb-gate { grid-template-columns:36px 1fr; }
   .rb-gate .o { grid-column:2 / 3; padding-top:0; }
-  .rb-gate .q { border-bottom:0; }
-  .rb-gate .id { border-bottom:0; }
+  .rb-gate .q, .rb-gate .id { border-bottom:0; }
   .rb-fair { grid-template-columns:1fr 1fr; }
+  table.fr-t.stack, table.fr-t.stack tbody { display:block; min-width:0; overflow:visible; }
+  table.fr-t.stack thead, table.fr-t.stack colgroup { display:none; }
+  table.fr-t.stack tr { display:block; padding:10px 0; border-bottom:1px solid var(--fr-line); }
+  table.fr-t.stack td { display:block; padding:2px 0; border:0; white-space:normal; background:none; }
+  table.fr-t.stack td.k { font-size:15px; margin-bottom:2px; }
+  table.fr-t.stack td[data-l] { display:flex; gap:8px; align-items:baseline; }
+  table.fr-t.stack td[data-l]::before { content:attr(data-l); flex:0 0 88px; font-size:12px; font-weight:700; color:var(--fr-mute); }
+  table.fr-t.stack td[data-l] > .v { flex:1 1 auto; min-width:0; }
+  table.fr-t.stack td.hi { color:var(--fr-ink); }
 }
 </style>
 </head>
@@ -542,7 +602,7 @@ table.fr-t td .s { display:block; font-size:11px; color:var(--fr-mute); margin-t
     <div class="rh-main">
     <div class="label">위드런 x 브랜드라이즈</div>
     <h1>가맹 모집 광고 리서치북</h1>
-    <div class="h1sub">DB 수집 구조 · DB 품질 · 예비 창업자 · 규제</div>
+    <div class="h1sub">지금의 가맹 광고 · 진짜 DB를 모으는 방법</div>
     </div>
     <div class="meta-grid">
       <div class="meta-item"><div class="mk">공급자</div><div class="mv">브랜드라이즈 by HIZ</div></div>
@@ -553,129 +613,175 @@ table.fr-t td .s { display:block; font-size:11px; color:var(--fr-mute); margin-t
   </div>
 
   <div class="summary-box">
-    <div class="hl-label">Summary · 가맹 모집 광고 시장</div>
-    <div class="lede">DB 건수로 사고파는 시장에서 <em>계약에 가까운 문의</em>를 따로 세는 장치가 필요합니다.</div>
-    <div class="fr-stats">
-      <div><div class="k">활성 모집 광고</div><div class="v">433<small>건</small></div><div class="d">광고주 214곳 · 12/4 메타 광고 라이브러리</div></div>
-      <div><div class="k">공개된 DB 단가</div><div class="v">1 – 87<small>만원</small></div><div class="d">1건의 정의가 출처마다 다름</div></div>
-      <div><div class="k">문의 → 계약</div><div class="v">3 – 6<small>%</small></div><div class="d">대행사 2곳 서술 · 근거 비공개</div></div>
-      <div><div class="k">매출 숫자 광고주</div><div class="v">66<small>곳</small></div><div class="d">정보공개서 언급 광고 6건</div></div>
-    </div>
+    <div class="hl-label">Summary · 2026-12-04 직접 수집</div>
+    <div class="lede">대행사가 본사에 파는 것은 주로 문의 건수와 건당 단가입니다. <em>진짜 DB</em>는 1건을 어디까지로 세는지, 통화 결과를 남기는지에서 갈립니다.</div>
+    <div class="rb-sum"><div class="h l">지금의 가맹 광고 · 근거</div><div class="h r">다르게 할 수 있는 방식</div><div class="no">01</div><div class="now"><b>대행 상품의 기준 = 문의 건수와 건당 단가</b><small>본사 대상 광고 7곳 중 조건 충족 기준 과금 0곳 · 공개 DB 단가 1 – 87만원</small></div><div class="ar">→</div><div class="to">1건의 정의를 계약 첫 줄에 · 단계별 단가로 비교</div><div class="no">02</div><div class="now"><b>광고주 31%가 피드 안 양식으로 문의 수집</b><small>메타 양식 광고주 60곳 / 196곳 · 제출이 쉬운 만큼 허수 서술</small></div><div class="ar">→</div><div class="to">「높은 의도」 양식 · 조건 질문 · 즉시 확인 연락</div><div class="no">03</div><div class="now"><b>소재는 혜택과 숫자 경쟁</b><small>면제 · 지원금 46% · 매출 숫자 35% · 근거 언급 6 / 138건</small></div><div class="ar">→</div><div class="to">비용 · 조건을 앞에 · 정보공개서 범위 안의 숫자</div><div class="no">04</div><div class="now"><b>제출 1건이 여러 본사로</b><small>비교 상담형 광고 · 다중 송출 · 「본사마다 전화하기 싫다」</small></div><div class="ar">→</div><div class="to">브랜드를 지정한 문의만 따로 집계 · 지정형 플랫폼</div><div class="no">05</div><div class="now"><b>통화 결과는 본사 영업팀 기록에만</b><small>메타 품질 최적화 조건 = 월 200건 · 28일 이내 단계 · CRM 회신</small></div><div class="ar">→</div><div class="to">통화 결과 단계 기록부터 · 규모가 되면 메타 회신</div></div>
   </div>
 
-  <div class="section">
-    <div class="sec-head"><h2>DB가 모이는 <em>경로</em></h2><div class="sec-sub">채널별 수집 방식 · 과금 · 공개 단가</div></div>
+  <div class="rb-part"><div class="pn">Part 1</div><div class="pt">지금의 가맹 광고</div><div class="pd">어디서 · 어떤 문구로 · 무엇을 1건으로 세며 DB를 모으는가</div></div>
 
-    <table class="fr-t"><colgroup><col style="width:15%"><col style="width:18%"><col style="width:17%"><col style="width:24%"><col style="width:26%"></colgroup><thead><tr><th>채널</th><th>모으는 방식</th><th>과금</th><th>공개 단가 · 규모</th><th>품질 관련 관찰</th></tr></thead><tbody><tr><td class="k">메타 인스턴트 양식</td><td>피드 광고 안에서 양식 제출</td><td>광고비(노출 · 클릭)</td><td>DB 4 – 11만원<span class="fr-ref">A1</span><span class="fr-ref">A16</span></td><td>기본값 「더 많은 볼륨」 · 「높은 의도」는 제출 전 검토 단계<span class="fr-ref">M1</span></td></tr><tr><td class="k">당근 인앱 리드폼</td><td>동네 피드 광고 안에서 양식 제출</td><td>—</td><td>상담당 비용 파워링크의 약 절반 · 사례 1건<span class="fr-ref">A15</span></td><td>2024 「허수 비율 높음」 · 2026 「단가 절반」 판정 엇갈림<span class="fr-ref">A2</span><span class="fr-ref">A15</span></td></tr><tr><td class="k">네이버 검색광고</td><td>검색어 입찰 → 상담 페이지</td><td>클릭당 · 브랜드검색 기간 고정가</td><td>「창업」 클릭당 1 – 4만원 · 문의당 4.7 – 87만원<span class="fr-ref">A27</span><span class="fr-ref">A29</span></td><td>검색 의도 분명 · 클릭 단가 높음</td></tr><tr><td class="k">창업 포털</td><td>포털 상담 신청 → 본사 전달</td><td>노출 상품 월 50 – 400만원 · 계약당 5%</td><td>선별 상담 건당 10만원<span class="fr-ref">P1</span></td><td>업종 내 여러 본사 전달 구조와 브랜드 지정 구조 공존<span class="fr-ref">P6</span><span class="fr-ref">P7</span><span class="fr-ref">P8</span></td></tr><tr><td class="k">창업박람회</td><td>부스 상담 · QR 동의</td><td>부스 200 – 280만원 고정</td><td>—</td><td>여러 브랜드를 한자리에서 비교<span class="fr-ref">A30</span><span class="fr-ref">P15</span></td></tr><tr><td class="k">유튜브 창업 채널</td><td>브랜드 소개 영상 · 채널 노출</td><td>비공개</td><td>영상당 조회 약 1만회 · 창업의신 기준</td><td>2026 영상 30개 중 13개 유료 광고 표시</td></tr></tbody></table>
+  <div class="section">
+    <div class="sec-head"><h2>DB가 모이는 <em>경로와 단가</em></h2><div class="sec-sub">채널별 수집 방식 · 과금 · 공개 단가</div></div>
+
+    <table class="fr-t stack"><colgroup><col style="width:15%"><col style="width:18%"><col style="width:17%"><col style="width:24%"><col style="width:26%"></colgroup><thead><tr><th>채널</th><th>모으는 방식</th><th>과금</th><th>공개 단가 · 규모</th><th>품질 관련 관찰</th></tr></thead><tbody><tr><td class="k">메타 인스턴트 양식</td><td data-l="모으는 방식"><span class="v">피드 광고 안에서 양식 제출</span></td><td data-l="과금"><span class="v">광고비(노출 · 클릭)</span></td><td data-l="공개 단가 · 규모"><span class="v">DB 4 – 11만원<span class="fr-ref">A1</span><span class="fr-ref">A16</span></span></td><td data-l="품질 관련 관찰"><span class="v">기본값 「더 많은 볼륨」 · 「높은 의도」는 제출 전 검토 단계<span class="fr-ref">M1</span></span></td></tr><tr><td class="k">당근 인앱 리드폼</td><td data-l="모으는 방식"><span class="v">동네 피드 광고 안에서 양식 제출</span></td><td data-l="과금"><span class="v">—</span></td><td data-l="공개 단가 · 규모"><span class="v">상담당 비용 파워링크의 약 절반 · 사례 1건<span class="fr-ref">A15</span></span></td><td data-l="품질 관련 관찰"><span class="v">2024 「허수 비율 높음」 · 2026 「단가 절반」 판정 엇갈림<span class="fr-ref">A2</span><span class="fr-ref">A15</span></span></td></tr><tr><td class="k">네이버 검색광고</td><td data-l="모으는 방식"><span class="v">검색어 입찰 → 상담 페이지</span></td><td data-l="과금"><span class="v">클릭당 · 브랜드검색 기간 고정가</span></td><td data-l="공개 단가 · 규모"><span class="v">「창업」 클릭당 1 – 4만원 · 문의당 4.7 – 87만원<span class="fr-ref">A27</span><span class="fr-ref">A29</span></span></td><td data-l="품질 관련 관찰"><span class="v">검색 의도 분명 · 클릭 단가 높음</span></td></tr><tr><td class="k">창업 포털</td><td data-l="모으는 방식"><span class="v">포털 상담 신청 → 본사 전달</span></td><td data-l="과금"><span class="v">노출 상품 월 50 – 400만원 · 계약당 5%</span></td><td data-l="공개 단가 · 규모"><span class="v">선별 상담 건당 10만원<span class="fr-ref">P1</span></span></td><td data-l="품질 관련 관찰"><span class="v">업종 내 여러 본사 전달 구조와 브랜드 지정 구조 공존<span class="fr-ref">P6</span><span class="fr-ref">P7</span><span class="fr-ref">P8</span></span></td></tr><tr><td class="k">창업박람회</td><td data-l="모으는 방식"><span class="v">부스 상담 · QR 동의</span></td><td data-l="과금"><span class="v">부스 200 – 280만원 고정</span></td><td data-l="공개 단가 · 규모"><span class="v">—</span></td><td data-l="품질 관련 관찰"><span class="v">여러 브랜드를 한자리에서 비교<span class="fr-ref">A30</span><span class="fr-ref">P15</span></span></td></tr><tr><td class="k">유튜브 창업 채널</td><td data-l="모으는 방식"><span class="v">브랜드 소개 영상 · 채널 노출</span></td><td data-l="과금"><span class="v">비공개</span></td><td data-l="공개 단가 · 규모"><span class="v">영상당 조회 약 1만회 · 창업의신 기준</span></td><td data-l="품질 관련 관찰"><span class="v">2026 영상 30개 중 13개 유료 광고 표시</span></td></tr></tbody></table>
     <h3 class="block-t">1건의 정의에 따라 달라지는 DB 단가</h3>
-    <div class="rb-range"><div class="l">판매형 창업 DB<small>생활형 · 고투자 업종</small></div><div class="t" title="판매형 창업 DB 1 – 8만원"><i style="left:0.00%;width:45.15%"></i></div><div class="v">1 – 8만원</div><div class="l">메타 양식 DB<small>대행사 사례 2곳</small></div><div class="t" title="메타 양식 DB 4 – 11만원"><i style="left:30.10%;width:21.97%"></i></div><div class="v">4 – 11만원</div><div class="l">수량 패키지<small>7일 10건 – 60일 100건</small></div><div class="t" title="수량 패키지 8.5 – 13만원"><i style="left:46.47%;width:9.23%"></i></div><div class="v">8.5 – 13만원</div><div class="l">선별 상담<small>매니저 1차 통화 후 전달</small></div><div class="t" title="선별 상담 10만원"><i class="p" style="left:49.11%;width:1.74%"></i></div><div class="v">10만원</div><div class="l">검색광고 문의<small>2023 – 2024 사례</small></div><div class="t" title="검색광고 문의 4.7 – 87만원"><i style="left:33.60%;width:63.37%"></i></div><div class="v">4.7 – 87만원</div><div></div><div class="rb-axis"><span style="left:0.0%">1만</span><span style="left:23.9%">3만</span><span style="left:50.0%">10만</span><span style="left:73.9%">30만</span><span style="left:100.0%">100만원</span></div><div></div></div>
+    <div class="rb-range"><div class="l">판매형 창업 DB<small>생활형 · 고투자 업종</small></div><div class="t" title="판매형 창업 DB 1 – 8만원"><i style="left:0.00%;width:45.15%"></i></div><div class="v">1 – 8만원</div><div class="l">메타 양식 DB<small>대행사 사례 2곳</small></div><div class="t" title="메타 양식 DB 4 – 11만원"><i style="left:30.10%;width:21.97%"></i></div><div class="v">4 – 11만원</div><div class="l">수량 패키지<small>7일 10건 – 60일 100건</small></div><div class="t" title="수량 패키지 8.5 – 13만원"><i style="left:46.47%;width:9.23%"></i></div><div class="v">8.5 – 13만원</div><div class="l">선별 상담<small>매니저 1차 통화 후 전달</small></div><div class="t" title="선별 상담 10만원"><i class="p" style="left:49.11%;width:1.74%"></i></div><div class="v">10만원</div><div class="l">검색광고 문의<small>2023 – 2024 사례</small></div><div class="t" title="검색광고 문의 4.7 – 87만원"><i style="left:33.60%;width:63.37%"></i></div><div class="v">4.7 – 87만원</div><div></div><div class="rb-axis"><span style="left:0.0%">1만</span><span class=mn style="left:23.9%">3만</span><span style="left:50.0%">10만</span><span class=mn style="left:73.9%">30만</span><span style="left:100.0%">100만원</span></div><div></div></div>
     <div class="fr-callout"><b>비교 전에 고정할 것 = 유효 DB 정의</b> · 단순 제출 · 중복 제거 · 선별 상담 · 방문 중 무엇을 1건으로 세는지 출처마다 다름<span class="fr-ref">A13</span><span class="fr-ref">A23</span></div>
     <div class="note">※ 로그 축 · 주황 = 범위, 파랑 = 단일 가격 · 출처 = 대행사 공개 사례(홍보 자료)와 플랫폼 공시 · 조회 2026-12-04</div>
 
   </div>
 
   <div class="section">
-    <div class="sec-head"><h2>활성 모집 광고 <em>433건</em></h2><div class="sec-sub">메타 광고 라이브러리 · 2026-12-04 · 키워드 10개</div></div>
+    <div class="sec-head"><h2>모집 광고의 <em>경로와 문구</em></h2><div class="sec-sub">메타 광고 라이브러리 활성 광고 · 2026-12-04 · 키워드 10개</div></div>
 
     <div class="statrow">
       <div class="sc"><div class="l">수집 광고</div><div class="v">653</div><div class="d">키워드 10개 · 중복 제거</div></div>
-      <div class="sc"><div class="l">모집 문구 광고</div><div class="v">433</div><div class="d">가맹 문의 · 창업 상담 · 예비 점주 등</div></div>
-      <div class="sc"><div class="l">광고주</div><div class="v">214<small>곳</small></div><div class="d">외식 104 · 카페 · 디저트 65</div></div>
-      <div class="sc"><div class="l">30일 이상 집행</div><div class="v">54<small>%</small></div><div class="d">광고주 기준 · 116곳</div></div>
+      <div class="sc"><div class="l">가맹 모집 광고</div><div class="v">400</div><div class="d">본사 대상 대행 · 컨설팅 · 장비 광고 제외</div></div>
+      <div class="sc"><div class="l">광고주</div><div class="v">196<small>곳</small></div><div class="d">외식 109 · 카페 47 · 기타 40</div></div>
+      <div class="sc"><div class="l">30일 이상 집행</div><div class="v">55<small>%</small></div><div class="d">광고주 기준 · 107곳</div></div>
     </div>
     <div class="split2" style="margin-top:22px;">
       <div>
-        <h3 class="block-t" style="margin-top:0;">광고주 업종</h3>
-        <div class="rb-hbars"><div class="l">외식</div><div class="t" title="외식 104곳 (49%)"><i style="width:48.6%"></i></div><div class="v">49%<small> 104곳</small></div><div class="l">카페·디저트</div><div class="t" title="카페·디저트 65곳 (30%)"><i style="width:30.4%"></i></div><div class="v">30%<small> 65곳</small></div><div class="l">기타</div><div class="t" title="기타 45곳 (21%)"><i style="width:21.0%"></i></div><div class="v">21%<small> 45곳</small></div></div>
-        <h3 class="block-t">소재 형식 · 광고 433건 중</h3>
-        <div class="rb-hbars"><div class="l">영상</div><div class="t" title="영상 120곳 (28%)"><i style="width:27.7%"></i></div><div class="v">28%<small> 120건</small></div><div class="l">이미지 · 기타</div><div class="t" title="이미지 · 기타 313곳 (72%)"><i class="g" style="width:72.3%"></i></div><div class="v">72%<small> 313건</small></div></div>
-        <div class="fr-callout" style="margin-top:18px;"><b>매출 · 수익 숫자를 쓴 광고 140건 중 정보공개서 언급 6건</b><br>숫자의 산정 근거를 함께 밝힌 광고가 드문 시장</div>
+        <h3 class="block-t" style="margin-top:0;">문의가 들어오는 경로 · 광고 기준</h3>
+        <div class="rb-hbars"><div class="l">자사 사이트</div><div class="t" title="자사 사이트 235건 (59%)"><i style="width:58.8%"></i></div><div class="v">59%<small> 235건</small></div><div class="l">메타 인스턴트 양식</div><div class="t" title="메타 인스턴트 양식 115건 (29%)"><i style="width:28.7%"></i></div><div class="v">29%<small> 115건</small></div><div class="l">인스타 프로필</div><div class="t" title="인스타 프로필 28건 (7%)"><i style="width:7.0%"></i></div><div class="v">7%<small> 28건</small></div><div class="l">외부 양식 · 창업 포털</div><div class="t" title="외부 양식 · 창업 포털 11건 (3%)"><i class="g" style="width:2.8%"></i></div><div class="v">3%<small> 11건</small></div><div class="l">DB 수집 페이지</div><div class="t" title="DB 수집 페이지 9건 (2%)"><i class="g" style="width:2.2%"></i></div><div class="v">2%<small> 9건</small></div></div>
+        <div class="rb-facts">
+          <div><div class="k">메타 양식을 쓰는 광고주</div><div class="v">60<small>곳 · 31%</small></div></div>
+          <div><div class="k">본문에 전화번호 노출</div><div class="v">65<small>곳 · 33%</small></div></div>
+        </div>
+        <div class="fr-callout"><b>매출 · 수익 숫자를 쓴 광고 138건 중 정보공개서 언급 6건</b><br>숫자의 산정 근거를 함께 밝힌 광고가 드문 시장</div>
       </div>
       <div>
-        <h3 class="block-t" style="margin-top:0;">문구 유형 · 광고주 214곳 중</h3>
-        <div class="rb-hbars"><div class="l">무경험 · 쉬운 운영</div><div class="t" title="무경험 · 쉬운 운영 71곳 (33%)"><i style="width:33.2%"></i></div><div class="v">33%<small> 71곳</small></div><div class="l">매출 · 수익 숫자</div><div class="t" title="매출 · 수익 숫자 66곳 (31%)"><i style="width:30.8%"></i></div><div class="v">31%<small> 66곳</small></div><div class="l">가맹비 · 교육비 면제</div><div class="t" title="가맹비 · 교육비 면제 64곳 (30%)"><i style="width:29.9%"></i></div><div class="v">30%<small> 64곳</small></div><div class="l">창업비용 숫자</div><div class="t" title="창업비용 숫자 49곳 (23%)"><i style="width:22.9%"></i></div><div class="v">23%<small> 49곳</small></div><div class="l">선착순 · 기간 한정</div><div class="t" title="선착순 · 기간 한정 40곳 (19%)"><i style="width:18.7%"></i></div><div class="v">19%<small> 40곳</small></div><div class="l">매장 수 · 실적</div><div class="t" title="매장 수 · 실적 40곳 (19%)"><i style="width:18.7%"></i></div><div class="v">19%<small> 40곳</small></div><div class="l">업종변경</div><div class="t" title="업종변경 37곳 (17%)"><i style="width:17.3%"></i></div><div class="v">17%<small> 37곳</small></div><div class="l">점주 이야기</div><div class="t" title="점주 이야기 9곳 (4%)"><i class="g" style="width:4.2%"></i></div><div class="v">4%<small> 9곳</small></div><div class="l">정보공개서 언급</div><div class="t" title="정보공개서 언급 6곳 (3%)"><i class="g" style="width:2.8%"></i></div><div class="v">3%<small> 6곳</small></div><div class="l">설명회</div><div class="t" title="설명회 4곳 (2%)"><i class="g" style="width:1.9%"></i></div><div class="v">2%<small> 4곳</small></div></div>
+        <h3 class="block-t" style="margin-top:0;">광고 문구 · 광고주 기준</h3>
+        <div class="rb-hbars"><div class="l">가맹비 면제 · 창업 지원금</div><div class="t" title="가맹비 면제 · 창업 지원금 90곳 (46%)"><i style="width:45.9%"></i></div><div class="v">46%<small> 90곳</small></div><div class="l">매출 · 수익 숫자</div><div class="t" title="매출 · 수익 숫자 69곳 (35%)"><i style="width:35.2%"></i></div><div class="v">35%<small> 69곳</small></div><div class="l">무경험 · 쉬운 운영</div><div class="t" title="무경험 · 쉬운 운영 69곳 (35%)"><i style="width:35.2%"></i></div><div class="v">35%<small> 69곳</small></div><div class="l">업종변경</div><div class="t" title="업종변경 45곳 (23%)"><i style="width:23.0%"></i></div><div class="v">23%<small> 45곳</small></div><div class="l">선착순 · 기간 한정</div><div class="t" title="선착순 · 기간 한정 44곳 (22%)"><i style="width:22.4%"></i></div><div class="v">22%<small> 44곳</small></div><div class="l">창업비용 숫자</div><div class="t" title="창업비용 숫자 42곳 (21%)"><i style="width:21.4%"></i></div><div class="v">21%<small> 42곳</small></div><div class="l">매장 수 · 실적</div><div class="t" title="매장 수 · 실적 34곳 (17%)"><i style="width:17.3%"></i></div><div class="v">17%<small> 34곳</small></div><div class="l">점주 이야기</div><div class="t" title="점주 이야기 12곳 (6%)"><i class="g" style="width:6.1%"></i></div><div class="v">6%<small> 12곳</small></div><div class="l">정보공개서 언급</div><div class="t" title="정보공개서 언급 5곳 (3%)"><i class="g" style="width:2.6%"></i></div><div class="v">3%<small> 5곳</small></div><div class="l">설명회</div><div class="t" title="설명회 4곳 (2%)"><i class="g" style="width:2.0%"></i></div><div class="v">2%<small> 4곳</small></div></div>
+        <div class="note" style="margin-top:10px;">※ 1곳이 여러 유형을 쓸 수 있어 합계가 100%를 넘음 · 브랜드명 대신 「창업정보모음」 「창업 백서」 같은 정보 채널형 페이지 이름으로 집행한 광고주 11곳</div>
       </div>
     </div>
     <h3 class="block-t">소재 사례 · 커피 · 외식</h3>
     <div class="rb-ads"><div class="rb-ad"><div class="im"><img src="images/franchise/ad_baekeok.jpg" alt="백억커피 가맹 모집 광고" loading="lazy" width="360" height="360"></div><div class="b"><div class="n">백억커피<small>10/29 –</small></div><div class="h">매장 수 · 매출 순위 · 선착순 창업 지원금</div></div></div><div class="rb-ad"><div class="im"><img src="images/franchise/ad_cafegate.jpg" alt="카페게이트 가맹 모집 광고" loading="lazy" width="360" height="360"></div><div class="b"><div class="n">카페게이트<small>10/29 –</small></div><div class="h">가맹비 0원 · 공정위 공시 창업비 비교 · 10초 양식</div></div></div><div class="rb-ad"><div class="im"><img src="images/franchise/ad_hio.jpg" alt="하이오커피 가맹 모집 광고" loading="lazy" width="360" height="360"></div><div class="b"><div class="n">하이오커피<small>8/21 –</small></div><div class="h">단일 매장 최고 매출 · 지역 한정 창업비 지원</div></div></div><div class="rb-ad"><div class="im"><img src="images/franchise/ad_oozy.jpg" alt="우지커피 가맹 모집 광고" loading="lazy" width="360" height="360"></div><div class="b"><div class="n">우지커피<small>10/6 –</small></div><div class="h">10평대 단일 매장 매출 · 혜택 총액 · 기준 매장 각주</div></div></div><div class="rb-ad"><div class="im"><img src="images/franchise/ad_tenpercent.jpg" alt="텐퍼센트커피 가맹 모집 광고" loading="lazy" width="360" height="360"></div><div class="b"><div class="n">텐퍼센트커피<small>11/29 –</small></div><div class="h">매장 수 · 선착순 창업 지원 1,500만원</div></div></div><div class="rb-ad"><div class="im"><img src="images/franchise/ad_ilpum.jpg" alt="일품양평해장국 가맹 모집 광고" loading="lazy" width="360" height="360"></div><div class="b"><div class="n">일품양평해장국<small>6/2 –</small></div><div class="h">500호점 · 지점별 월매출 5곳 공개 · 업종변경</div></div></div><div class="rb-ad"><div class="im"><img src="images/franchise/ad_deojinguk.jpg" alt="더진국 가맹 모집 광고" loading="lazy" width="360" height="360"></div><div class="b"><div class="n">더진국<small>9/7 –</small></div><div class="h">폐업 고민 사장님 대상 업종변경</div></div></div><div class="rb-ad"><div class="im"><img src="images/franchise/ad_najin.jpg" alt="나진국밥 가맹 모집 광고" loading="lazy" width="360" height="360"></div><div class="b"><div class="n">나진국밥<small>11/26 –</small></div><div class="h">월매출 · 원가율 · 가맹비 면제</div></div></div></div>
-    <div class="note">※ 메타 광고 라이브러리 2026-12-04 수집 · 한국 · 활성 광고 · 정규식 분류라 ±오차 · 30일 이상 집행 광고와 그 미만 광고의 문구 비중 차이는 유형별 6%p 이내라 집행 기간을 성과로 읽지 않음 · 날짜 = 게재 시작일</div>
+    <div class="note">※ 메타 광고 라이브러리 2026-12-04 수집 · 한국 · 활성 광고<span class="fr-ref">D3</span> · 메타 양식 = 경로 없는 fb.me 링크로 판정한 추정치 · 문구는 정규식 분류(무작위 40건 검수 · 명백한 오분류 1건, 판단이 갈리는 사례 4건) · 날짜 = 게재 시작일</div>
+
+  </div>
+
+  <div class="section">
+    <div class="sec-head"><h2>대행사가 <em>본사에 파는 것</em></h2><div class="sec-sub">같은 검색에 잡힌 가맹본부 대상 광고</div></div>
+
+    <table class="fr-t stack"><colgroup><col style="width:22%"><col style="width:13%"><col style="width:45%"><col style="width:20%"></colgroup><thead><tr><th>광고주</th><th>게재</th><th>광고 문구 요지</th><th>내세우는 성과</th></tr></thead><tbody><tr><td class="k">마케팅레버리지</td><td class="num" data-l="게재"><span class="v">11/25 –</span></td><td data-l="광고 문구 요지"><span class="v">「가맹본부 전용」 · 「100% 단독 상담 DB」 · 박람회 대비 상담 단가</span></td><td data-l="내세우는 성과"><span class="v">상담 DB 건당 단가</span></td></tr><tr><td class="k">애드포유</td><td class="num" data-l="게재"><span class="v">10/25 –</span></td><td data-l="광고 문구 요지"><span class="v">「같은 광고비, 가맹 문의는 더 많이」 · 무료 광고 진단</span></td><td data-l="내세우는 성과"><span class="v">문의 수</span></td></tr><tr><td class="k">마이프차</td><td class="num" data-l="게재"><span class="v">11/17 –</span></td><td data-l="광고 문구 요지"><span class="v">「유효 가맹 체결 3,000건 돌파」 · 모집 성과 공개</span></td><td data-l="내세우는 성과"><span class="v">체결 건수</span></td></tr><tr><td class="k">조율파트너스</td><td class="num" data-l="게재"><span class="v">12/1 –</span></td><td data-l="광고 문구 요지"><span class="v">첫 통화부터 대면 상담 · 후보 점포 탐색 대행 · 「브랜드 전용 영업 대시보드」</span></td><td data-l="내세우는 성과"><span class="v">상담 이력 공유</span></td></tr><tr><td class="k">프차플래너</td><td class="num" data-l="게재"><span class="v">4/9 –</span></td><td data-l="광고 문구 요지"><span class="v">홈페이지 문의 응대 누락 → AI 채팅 상담 자동화</span></td><td data-l="내세우는 성과"><span class="v">응대 누락 감소</span></td></tr><tr><td class="k">Businesshub · 한득현 외식업 지원센터</td><td class="num" data-l="게재"><span class="v">5/29 · 11/15 –</span></td><td data-l="광고 문구 요지"><span class="v">「신규 가맹점 확보」 · 가맹점 모집 대행</span></td><td data-l="내세우는 성과"><span class="v">신규 가맹점 확보</span></td></tr></tbody></table>
+    <div class="fr-callout"><b>내세우는 성과 = 단독 DB · 문의 수 · 상담 단가 · 체결 실적</b> · 통화 연결이나 조건 충족을 기준으로 과금한다고 밝힌 광고는 이번 수집에서 0곳<span class="fr-ref">D2</span></div>
+    <div class="rb-line"><b>예비 창업자 쪽 비교 상담형 광고</b> · 「창업 혜택 빵빵하게 주는 프랜차이즈, 지금 한 번에 상담받아보고 비교」 · 제출 1건이 여러 본사로 가는 구조<span class="fr-ref">D2</span><span class="fr-ref">A23</span></div>
+    <div class="note">※ 메타 광고 라이브러리 2026-12-04 · 가맹 키워드 검색에 함께 잡힌 본사 대상 광고 7곳 · 앞 장의 가맹 모집 광고 400건에서 제외</div>
 
   </div>
 
   <div class="section">
     <div class="sec-head"><h2>DB 품질이 새는 <em>지점</em></h2><div class="sec-sub">노출에서 계약까지 · 공개 자료에 나온 누수</div></div>
 
-    <div class="rb-flow"><div class="fs"><div class="st">노출</div><div class="lk"><div class="t">자동 확장 · 리워드 지면</div><div class="d">허수 증가 서술 · 대행사 2곳<span class="fr-ref">A1</span><span class="fr-ref">A13</span></div></div></div><div class="fs"><div class="st">양식 제출</div><div class="lk"><div class="t">여러 본사 동시 송출</div><div class="d">「상담 시점에 이미 3~4번째 전화」<span class="fr-ref">A23</span></div></div><div class="lk"><div class="t">무료 안내 · 이벤트 소재</div><div class="d">문의율은 오르고 뒷단에서 무너짐<span class="fr-ref">A13</span></div></div></div><div class="fs"><div class="st">통화 연결</div><div class="lk"><div class="t">부재 · 연락 불가</div><div class="d">「10건 중 9건은 부재」 대행사 직원 글<span class="fr-ref">C1</span></div></div><div class="lk"><div class="t">문의 311 → 통화 110</div><div class="d">35% · 대행사 사례 1건<span class="fr-ref">A15</span></div></div></div><div class="fs"><div class="st">조건 확인</div><div class="lk"><div class="t">예산 · 지역 불일치</div><div class="d">「예상 창업비용과 맞지 않는」 문의<span class="fr-ref">A22</span></div></div></div><div class="fs pair"><div class="sts"><div class="st">상담</div><div class="st">방문</div></div><div class="brk"><div class="t">본사 영업팀 기록에만 남는 구간</div><div class="d">통화 이후 결과를 대행사가 볼 수 없는 구조<span class="fr-ref">C1</span></div></div></div><div class="fs"><div class="st end">계약</div><div class="lk"><div class="t">문의 대비 계약 3 – 6%</div><div class="d">대행사 2곳 서술 · 근거 비공개<span class="fr-ref">A22</span><span class="fr-ref">A4</span></div></div></div></div>
+    <div class="rb-flow"><div class="fs"><div class="st">노출</div><div class="lk"><div class="t">자동 확장 · 리워드 지면</div><div class="d">허수 증가 서술 · 대행사 2곳<span class="fr-ref">A1</span><span class="fr-ref">A13</span></div></div></div><div class="fs"><div class="st">양식 제출</div><div class="lk"><div class="t">여러 본사 동시 송출</div><div class="d">「상담 시점에 이미 3~4번째 전화」<span class="fr-ref">A23</span></div></div><div class="lk"><div class="t">무료 안내 · 이벤트 소재</div><div class="d">문의율은 오르고 뒷단에서 무너짐<span class="fr-ref">A13</span></div></div></div><div class="fs"><div class="st">통화 연결</div><div class="lk"><div class="t">부재 · 연락 불가</div><div class="d">「10건 중 9건은 부재」 대행사 직원 글<span class="fr-ref">C1</span></div></div><div class="lk"><div class="t">통화 연결 35%</div><div class="d">문의 311 · 통화 110 · 사례 1건<span class="fr-ref">A15</span></div></div></div><div class="fs"><div class="st">조건 확인</div><div class="lk"><div class="t">예산 · 지역 불일치</div><div class="d">「예상 창업비용과 맞지 않는」 문의<span class="fr-ref">A22</span></div></div></div><div class="fs pair"><div class="sts"><div class="st">상담</div><div class="st">방문</div></div><div class="brk"><div class="t">본사 영업팀 기록에만 남는 구간</div><div class="d">통화 이후 결과를 대행사가 볼 수 없는 구조<span class="fr-ref">C1</span></div></div></div><div class="fs"><div class="st end">계약</div><div class="lk"><div class="t">문의 대비 계약 3 – 6%</div><div class="d">대행사 2곳 서술 · 근거 비공개<span class="fr-ref">A22</span><span class="fr-ref">A4</span></div></div></div></div>
     <div class="fr-callout"><b>DB 건수로 계약 + 결과 기록 부재 = 부풀릴 유인</b> · 월 수량이 목표가 되면 대행사가 최적화하는 지표도 건수<span class="fr-ref">C1</span></div>
 
   </div>
 
   <div class="section">
-    <div class="sec-head"><h2>예비 창업자가 <em>모이는 곳</em></h2><div class="sec-sub">커뮤니티 · 포털 · 유튜브 · 박람회 · 교육</div></div>
+    <div class="sec-head"><h2>받는 쪽에서 본 <em>가맹 광고</em></h2><div class="sec-sub">네이버 카페 공개 글 · 지역 맘카페 · 아사 · 커피 카페</div></div>
 
-    <div class="split2">
-      <div>
-        <h3 class="block-t" style="margin-top:0;">의향 × 도달</h3>
-        
+    <div class="rb-voc"><div class="g"><div class="gt">비용</div><div class="q">「일 그만두고 저가커피 창업 하려 준비중… 제가 생각 못한 비용이 또 뭐가 있을까」<span class="m">지역 맘카페 · 2025-04 · 조회 2,890</span></div><div class="q">「생각보다 가맹비랑 교육비, 초도 물품비가 어마어마하네요」<span class="m">아사 · 2026-05 · 국밥 프랜차이즈 검토</span></div><div class="q">「퇴직금 쥐고… 가장 먼저 계산기를 두드리게 되는 게 결국 '초기 비용'」<span class="m">아사 · 2026-10 · 조회 823</span></div></div><div class="g"><div class="gt">주변 경쟁 매장</div><div class="q">「메○커피, ○다방이 있는 동네에… 오픈하면 무리일까요」<span class="m">지역 맘카페 · 2026-08 · 조회 970 · 댓글 15</span></div><div class="q">「근처에 이미 메○랑 빽○○은 입점 중이라.. 브랜드 고민」<span class="m">지역 카페 · 2026-10 · 부부 창업</span></div></div><div class="g"><div class="gt">광고 · 상담 부담</div><div class="q">「광고성 답변보다는 직접 운영해 보신 사장님들의 솔직한」<span class="m">아사 예비사장 · 2026-10 · 댓글 25</span></div><div class="q">「광고성 정보가 너무 많아서 어떤 내용을 믿어야 할지」<span class="m">창업 카페 · 2026-06</span></div><div class="q">「상담받는 것에 대한 두려움이 있었습니다」<span class="m">부동산 카페 박람회 후기 · 2026-11</span></div><div class="q">「본사마다 직접 전화하기 싫다」 「안심번호가 좋다」<span class="m">창업 상담 앱을 고른 이유 · 글 2건 · 2023</span></div></div></div>
+    <div class="note">※ 네이버 카페 공개 글 · 작성자 익명 · 인용 속 타 브랜드명은 ○ 처리 · 2026-12-04 판독 · 사연형으로 꾸민 가맹 모집 글(템플릿 문구 노출) 사례가 아사에서 관찰됨</div>
+
+  </div>
+
+  <div class="rb-part"><div class="pn">Part 2</div><div class="pt">진짜 DB를 모으는 방법</div><div class="pd">의향 높은 사람이 모이는 채널 · 연결 방식이 다른 플랫폼 · 거르고 기록하는 장치</div></div>
+
+  <div class="section">
+    <div class="sec-head"><h2>의향 높은 사람이 <em>모이는 곳</em></h2><div class="sec-sub">의향 × 도달 판단 · 네이버 카페 측정값</div></div>
+
+    
     <div class="rb-map">
       <div></div><div class="ax">도달 작음</div><div class="ax">도달 큼</div>
       <div class="ax">의향<br>높음</div>
-      <div class="cell hi"><div class="ct">질문을 직접 올리는 사람</div>
+      <div class="cell hi"><div class="qv">의향 높음 · 도달 작음</div><div class="ct">질문을 직접 올리는 사람</div>
         <span class="chip">아사 예비사장 게시판<small>글당 약 180회</small></span>
         <span class="chip">협회 지역 기초교육<small>회당 80명</small></span>
         <span class="chip">포털 선별 상담<small>건당 10만원</small></span></div>
-      <div class="cell"><div class="ct">관찰 사례 4건</div>
+      <div class="cell"><div class="qv">의향 높음 · 도달 큼</div><div class="ct">질문 글이 많이 읽히는 곳</div>
         <span class="chip">지역 맘카페 창업 질문<small>282 – 2,890회 · 4건</small></span>
-        <div class="cv">저가커피 창업 질문이 아사 예비사장 글보다 많이 읽힘 · 이 밖에 의향 · 도달이 같이 큰 접점은 관찰되지 않음</div></div>
+        <div class="cv">저가커피 창업 질문이 아사 예비사장 글보다 많이 읽힘</div></div>
       <div class="ax">의향<br>불분명</div>
-      <div class="cell"><div class="ct">게시는 쉽지만 읽히지 않는 곳</div>
+      <div class="cell"><div class="qv">의향 불분명 · 도달 작음</div><div class="ct">게시는 쉽지만 읽히지 않는 곳</div>
         <span class="chip">카페 무료 가맹 모집 게시판<small>글당 4 – 64회</small></span>
         <span class="chip">아사 브랜드 게시판<small>76 – 200회</small></span></div>
-      <div class="cell"><div class="ct">시청자 의향 측정 불가</div>
+      <div class="cell"><div class="qv">의향 불분명 · 도달 큼</div><div class="ct">시청자 의향 측정 불가</div>
         <span class="chip">유튜브 브랜드 소개<small>영상당 약 1만회</small></span>
         <span class="chip">창업박람회<small>탐색 단계 다수</small></span></div>
     </div>
 
+    <div class="note" style="margin-top:8px;">※ 칸 배치 = 아래 측정값을 근거로 한 히즈 판단 · 칩 안 숫자 = 측정값</div>
+    <div class="split2" style="margin-top:8px;">
+      <div class="rb-cafe">
+        <h3 class="block-t">도달 규모 · 자영업 · 창업 네이버 카페 회원 수</h3>
+        <div class="rb-hbars"><div class="l">아프니까 사장이다</div><div class="t" title="아프니까 사장이다 1,986,259명"><i style="width:100.0%"></i></div><div class="v">199<small>만</small></div><div class="l">만렙사장</div><div class="t" title="만렙사장 1,154,614명"><i style="width:58.1%"></i></div><div class="v">115<small>만</small></div><div class="l">행복재테크</div><div class="t" title="행복재테크 681,809명"><i style="width:34.3%"></i></div><div class="v">68<small>만</small></div><div class="l">커피작업실</div><div class="t" title="커피작업실 257,339명"><i style="width:13.0%"></i></div><div class="v">26<small>만</small></div><div class="l">창사영</div><div class="t" title="창사영 248,817명"><i style="width:12.5%"></i></div><div class="v">25<small>만</small></div><div class="l">자영업자의 쉼터</div><div class="t" title="자영업자의 쉼터 202,023명"><i style="width:10.2%"></i></div><div class="v">20<small>만</small></div><div class="l">프리뷰</div><div class="t" title="프리뷰 135,467명"><i style="width:6.8%"></i></div><div class="v">14<small>만</small></div><div class="l">커직카</div><div class="t" title="커직카 127,925명"><i style="width:6.4%"></i></div><div class="v">13<small>만</small></div><div class="l">테사모</div><div class="t" title="테사모 100,748명"><i style="width:5.1%"></i></div><div class="v">10<small>만</small></div><div class="l">소상대</div><div class="t" title="소상대 98,158명"><i style="width:4.9%"></i></div><div class="v">10<small>만</small></div></div>
       </div>
       <div>
-        <h3 class="block-t" style="margin-top:0;">자영업 · 창업 네이버 카페 회원 수</h3>
-        <div class="rb-hbars"><div class="l">아프니까 사장이다</div><div class="t" title="아프니까 사장이다 1,986,259명"><i style="width:100.0%"></i></div><div class="v">199<small>만</small></div><div class="l">만렙사장</div><div class="t" title="만렙사장 1,154,614명"><i style="width:58.1%"></i></div><div class="v">115<small>만</small></div><div class="l">행복재테크</div><div class="t" title="행복재테크 681,809명"><i style="width:34.3%"></i></div><div class="v">68<small>만</small></div><div class="l">커피작업실</div><div class="t" title="커피작업실 257,339명"><i style="width:13.0%"></i></div><div class="v">26<small>만</small></div><div class="l">창사영</div><div class="t" title="창사영 248,817명"><i style="width:12.5%"></i></div><div class="v">25<small>만</small></div><div class="l">자영업자의 쉼터</div><div class="t" title="자영업자의 쉼터 202,023명"><i style="width:10.2%"></i></div><div class="v">20<small>만</small></div><div class="l">프리뷰</div><div class="t" title="프리뷰 135,467명"><i style="width:6.8%"></i></div><div class="v">14<small>만</small></div><div class="l">커직카</div><div class="t" title="커직카 127,925명"><i style="width:6.4%"></i></div><div class="v">13<small>만</small></div><div class="l">테사모</div><div class="t" title="테사모 100,748명"><i style="width:5.1%"></i></div><div class="v">10<small>만</small></div><div class="l">소상대</div><div class="t" title="소상대 98,158명"><i style="width:4.9%"></i></div><div class="v">10<small>만</small></div></div>
-        <h3 class="block-t">아사 창업 게시판 활동 · 2026-11 – 12</h3>
+        <h3 class="block-t">의향 신호 · 아사 창업 게시판 활동 2026-11 – 12</h3>
         <table class="fr-t"><thead><tr><th>게시판</th><th>하루 글</th><th>조회 중앙값</th><th>댓글 중앙값</th></tr></thead><tbody>
           <tr><td class="k">예비사장 이야기</td><td class="num">3.0개</td><td class="num">184회</td><td class="num">7개</td></tr>
           <tr><td class="k">무인 창업</td><td class="num">4.6개</td><td class="num">176회</td><td class="num">4개</td></tr>
         </tbody></table>
+        <div class="fr-callout"><b>예비 창업자가 모이는 공개 커뮤니티 = 네이버 카페 중심</b> · 오픈채팅은 소규모이거나 업체 운영 · 스레드 · 블라인드에서 창업 커뮤니티 규모 신호 없음</div>
         <div class="note" style="margin-top:8px;">※ 네이버 카페 공개 API · 2026-12-04 측정 · 최근 글 100개 · 조회 = 측정 시점 누적</div>
       </div>
     </div>
+
+  </div>
+
+  <div class="section">
+    <div class="sec-head"><h2>연결 방식이 다른 <em>플랫폼 · 박람회</em></h2><div class="sec-sub">브랜드 지정 · 본인 수락 · 선별 상담 · 2027년 박람회</div></div>
+
+    <table class="fr-t stack"><colgroup><col style="width:22%"><col style="width:46%"><col style="width:32%"></colgroup><thead><tr><th>플랫폼 · 방식</th><th>연결 방식</th><th>본사 과금</th></tr></thead><tbody><tr><td class="k">마이프차</td><td data-l="연결 방식"><span class="v">매니저 1차 통화 후 선별 상담만 전달<span class="fr-ref">P1</span></span></td><td data-l="본사 과금"><span class="v">건당 10만원</span></td></tr><tr><td class="k">스타터즈</td><td data-l="연결 방식"><span class="v">신청한 브랜드에서만 연락<span class="fr-ref">P8</span><span class="fr-ref">P9</span></span></td><td data-l="본사 과금"><span class="v">고정 500만원 + 계약당 5%</span></td></tr><tr><td class="k">창업플러스</td><td data-l="연결 방식"><span class="v">본인이 수락할 때만 연락처 전달<span class="fr-ref">P7</span><span class="fr-ref">A19</span></span></td><td data-l="본사 과금"><span class="v">계약 · 오픈 시 성공보수 방식 별도</span></td></tr><tr><td class="k">코엑스 박람회</td><td data-l="연결 방식"><span class="v">사전등록 · 부스 QR 동의<span class="fr-ref">P15</span><span class="fr-ref">A30</span></span></td><td data-l="본사 과금"><span class="v">부스 200 – 280만원</span></td></tr><tr><td class="k">단계별 성과형 대행</td><td data-l="연결 방식"><span class="v">상담 신청 · 전화 예약 · 방문 예약 · 방문<span class="fr-ref">A10</span></span></td><td data-l="본사 과금"><span class="v">단계별 과금</span></td></tr></tbody></table>
     <h3 class="block-t">2027년 1 – 5월 창업박람회 · 주황 = 2 – 3월 광고 기간 전후</h3>
     <div class="rb-fair"><div class="on"><div class="d">01. 14 – 16</div><div class="n">월드전람 프랜차이즈 창업박람회</div><div class="p">코엑스 · 회차당 200 – 300 브랜드</div></div><div class="on"><div class="d">02. 11 – 13</div><div class="n">제일창업박람회 부산</div><div class="p">벡스코 · 사전등록 무료</div></div><div class="on"><div class="d">03. 18 – 20</div><div class="n">제일창업박람회 대전</div><div class="p">DCC</div></div><div class=""><div class="d">04. 01 – 03</div><div class="n">IFS 프랜차이즈 박람회</div><div class="p">코엑스 · 직전 회차 530부스</div></div><div class=""><div class="d">04. 29 – 05. 01</div><div class="n">부산창업박람회</div><div class="p">벡스코 · 입장 5,000원</div></div></div>
-    <div class="fr-callout"><b>예비 창업자가 모이는 공개 커뮤니티 = 네이버 카페 중심</b> · 오픈채팅은 소규모이거나 업체 운영 · 스레드 · 블라인드에서 창업 커뮤니티 규모 신호 없음</div>
     <div class="note">※ 공공 창업교육 대표 사업(신사업창업사관학교)은 음식점 · 카페 창업을 원칙적으로 지원 대상에서 제외<span class="fr-ref">E5</span> · 부산권 협회 지회 무료 기초교육 회당 80명<span class="fr-ref">E4</span> · 박람회 일정<span class="fr-ref">E1</span><span class="fr-ref">E2</span><span class="fr-ref">E3</span></div>
 
   </div>
 
   <div class="section">
-    <div class="sec-head"><h2>예비 창업자의 <em>목소리</em></h2><div class="sec-sub">네이버 카페 공개 글 · 지역 맘카페 · 아사 · 커피 카페</div></div>
+    <div class="sec-head"><h2>지금과 다르게 <em>하는 방식</em></h2><div class="sec-sub">항목별 비교 · 공개 사례와 플랫폼 공시 근거</div></div>
 
-    <div class="rb-voc"><div class="g"><div class="gt">비용</div><div class="q">「일 그만두고 저가커피 창업 하려 준비중… 제가 생각 못한 비용이 또 뭐가 있을까」<span class="m">지역 맘카페 · 2025-04 · 조회 2,890</span></div><div class="q">「생각보다 가맹비랑 교육비, 초도 물품비가 어마어마하네요」<span class="m">아사 · 2026-05 · 국밥 프랜차이즈 검토</span></div><div class="q">「퇴직금 쥐고… 가장 먼저 계산기를 두드리게 되는 게 결국 '초기 비용'」<span class="m">아사 · 2026-10 · 조회 823</span></div></div><div class="g"><div class="gt">주변 경쟁 매장</div><div class="q">「메○커피, ○다방이 있는 동네에… 오픈하면 무리일까요」<span class="m">지역 맘카페 · 2026-08 · 조회 970 · 댓글 15</span></div><div class="q">「근처에 이미 메○랑 빽○○은 입점 중이라.. 브랜드 고민」<span class="m">지역 카페 · 2026-10 · 부부 창업</span></div></div><div class="g"><div class="gt">광고 · 상담 부담</div><div class="q">「광고성 답변보다는 직접 운영해 보신 사장님들의 솔직한」<span class="m">아사 예비사장 · 2026-10 · 댓글 25</span></div><div class="q">「광고성 정보가 너무 많아서 어떤 내용을 믿어야 할지」<span class="m">창업 카페 · 2026-06</span></div><div class="q">「상담받는 것에 대한 두려움이 있었습니다」<span class="m">부동산 카페 박람회 후기 · 2026-11</span></div></div></div>
-    <div class="fr-callout"><b>「본사마다 직접 전화하기 싫다」 · 「안심번호가 좋다」</b> · 창업 상담 앱을 고른 이유로 꼽은 글 2건(2023) · 연락처를 여러 본사에 넘기는 데 대한 부담</div>
-    <div class="note">※ 네이버 카페 공개 글 · 작성자 익명 · 인용 속 타 브랜드명은 ○ 처리 · 2026-12-04 판독 · 사연형으로 꾸민 가맹 모집 글(템플릿 문구 노출) 사례가 아사에서 관찰됨</div>
-
-  </div>
-
-  <div class="section">
-    <div class="sec-head"><h2>품질을 올리는 <em>장치</em></h2><div class="sec-sub">공개 사례 · 플랫폼 공시 · 2026년 변화</div></div>
-
-    <table class="fr-t"><colgroup><col style="width:28%"><col style="width:30%"><col style="width:42%"></colgroup><thead><tr><th>장치</th><th>거르는 것</th><th>근거</th></tr></thead><tbody><tr><td class="k">조건 질문 5개 이내</td><td>희망 지역 · 창업 시기 · 점포 보유 · 예산</td><td>대행사 4곳 권고 · 버거킹 · 공차 공식 양식<span class="fr-ref">A21</span><span class="fr-ref">A34</span><span class="fr-ref">P17</span><span class="fr-ref">P18</span></td></tr><tr><td class="k">메타 「높은 의도」 양식</td><td>제출 전 입력 내용 재확인</td><td>메타 개발자 문서 · 모바일 피드 전용<span class="fr-ref">M1</span><span class="fr-ref">A32</span></td></tr><tr><td class="k">비용 · 조건을 소재 앞에</td><td>맞지 않는 사람이 스스로 빠짐</td><td>DB 11만 → 4 – 5만원 · 대행사 사례 1곳<span class="fr-ref">A1</span></td></tr><tr><td class="k">접수 즉시 확인 연락</td><td>부재 · 이탈</td><td>확인 메시지 + 첫 통화에서 지역 · 시기 확인 권고<span class="fr-ref">A34</span></td></tr><tr><td class="k">브랜드 지정 · 본인 수락</td><td>여러 본사 동시 송출</td><td>창업플러스 · 스타터즈 · 코엑스 박람회 QR 동의<span class="fr-ref">P7</span><span class="fr-ref">P8</span><span class="fr-ref">P15</span></td></tr><tr><td class="k">통화 결과를 광고 계정에 회신</td><td>최적화 기준을 「제출」에서 「상담」으로</td><td>메타 품질 최적화 · CRM 연동 · 대행사 인용<span class="fr-ref">A36</span></td></tr><tr><td class="k">유효 DB 정의 · 1건 1처 · 광고별 번호</td><td>계약 · 측정</td><td>번호와 통화 기록은 본사 소유로<span class="fr-ref">A13</span><span class="fr-ref">A24</span><span class="fr-ref">A31</span></td></tr></tbody></table>
-    <div class="fr-callout"><b>조건 질문을 넣으면 문의 수 20 – 30% 감소</b> · 대행사 1곳 주장 · 데이터 미공개<span class="fr-ref">A13</span> · 양식에서 거르는 방식과 소재에서 거르는 방식(비용 · 조건 노출)의 공개 비교 데이터 없음</div>
-    <h3 class="block-t">2026년 변화</h3>
-    <div class="rb-steps" style="--n:6"><div><div class="d">2026. 01</div><div class="n">공정위 정보공개서 개정 예고 · 예상매출 산정 범위에 폐업 가맹점 포함 · 생존율 항목 추가<span class="fr-ref">K3</span></div></div><div><div class="d">2026. 04</div><div class="n">마이프차 문의 정책 변경 · 선별 상담 건당 10만원 · 베이직 · 스탠다드는 이 방식으로만 수신<span class="fr-ref">P1</span></div></div><div><div class="d">2026. 05</div><div class="n">귀한족발 · 홈페이지 모집 광고 「매장 수」 표시광고법 시정명령<span class="fr-ref">K2</span></div></div><div><div class="d">2026. 08</div><div class="n">창업플러스 약관 · 본인이 수락할 때만 연락처 전달<span class="fr-ref">P7</span></div></div><div><div class="d">2026. 10</div><div class="n">가맹사업법 제9조 시행 · 허위 · 과장 정보 제공 금지<span class="fr-ref">L1</span></div></div><div><div class="d">2026. 12</div><div class="n">시행령 제8조 시행 · 예상수익 과장 등 금지 유형<span class="fr-ref">L5</span></div></div></div>
+    <table class="fr-t stack"><colgroup><col style="width:15%"><col style="width:31%"><col style="width:54%"></colgroup><thead><tr><th>항목</th><th>지금의 방식</th><th>다르게 하는 방식</th></tr></thead><tbody><tr><td class="k">1건의 정의</td><td data-l="지금의 방식"><span class="v">양식 제출 1건 = DB 1건</span></td><td class="hi" data-l="다르게 하는 방식"><span class="v">통화 연결 · 조건 충족 · 상담 예약을 단계별로 세고 계약서 첫 줄에 정의<span class="fr-ref">A13</span><span class="fr-ref">A24</span></span></td></tr><tr><td class="k">과금</td><td data-l="지금의 방식"><span class="v">월 DB 수량 · 건당 단가</span></td><td class="hi" data-l="다르게 하는 방식"><span class="v">광고비 실비 + 운영비, 또는 선별 상담 · 단계별 성과 과금<span class="fr-ref">P1</span><span class="fr-ref">A10</span><span class="fr-ref">A19</span><span class="fr-ref">P9</span></span></td></tr><tr><td class="k">지면 · 최적화</td><td data-l="지금의 방식"><span class="v">자동 확장 지면 · 「더 많은 볼륨」 기본값</span></td><td class="hi" data-l="다르게 하는 방식"><span class="v">지면 제한 · 「높은 의도」 양식 · 품질 최적화 조건 확인<span class="fr-ref">A1</span><span class="fr-ref">M1</span><span class="fr-ref">M2</span></span></td></tr><tr><td class="k">소재</td><td data-l="지금의 방식"><span class="v">면제 · 지원금 46% · 매출 숫자 35%</span></td><td class="hi" data-l="다르게 하는 방식"><span class="v">창업비용 · 조건을 앞에 두어 맞지 않는 사람이 스스로 빠지게<span class="fr-ref">D3</span><span class="fr-ref">A1</span></span></td></tr><tr><td class="k">양식</td><td data-l="지금의 방식"><span class="v">이름 · 연락처 중심</span></td><td class="hi" data-l="다르게 하는 방식"><span class="v">희망 지역 · 창업 시기 · 점포 보유 · 예산 질문 5개 이내<span class="fr-ref">A21</span><span class="fr-ref">A34</span><span class="fr-ref">P17</span><span class="fr-ref">P18</span></span></td></tr><tr><td class="k">연결</td><td data-l="지금의 방식"><span class="v">여러 본사 동시 송출 · 비교 상담</span></td><td class="hi" data-l="다르게 하는 방식"><span class="v">우리 브랜드를 지정해 들어온 문의만 따로 집계<span class="fr-ref">A23</span><span class="fr-ref">P7</span><span class="fr-ref">P8</span></span></td></tr><tr><td class="k">첫 연락</td><td data-l="지금의 방식"><span class="v">접수 후 순차 통화</span></td><td class="hi" data-l="다르게 하는 방식"><span class="v">접수 즉시 확인 메시지 + 첫 통화에서 지역 · 시기 확인<span class="fr-ref">A16</span><span class="fr-ref">A34</span></span></td></tr><tr><td class="k">결과 기록</td><td data-l="지금의 방식"><span class="v">통화 결과가 본사 영업팀에만</span></td><td class="hi" data-l="다르게 하는 방식"><span class="v">단계별 결과를 한 시트에 남겨 매주 소재 · 양식 판단에 사용<span class="fr-ref">C1</span><span class="fr-ref">A31</span><span class="fr-ref">M3</span></span></td></tr></tbody></table>
+    <div class="fr-callout"><b>거르는 장치 = 문의 수 감소와 건당 단가 상승</b> · 조건 질문을 넣으면 문의 20 – 30% 감소(대행사 1곳 주장 · 데이터 미공개)<span class="fr-ref">A13</span> · 비교 기준을 제출 건당에서 조건 충족 건당으로 바꿔야 판단 가능</div>
 
   </div>
 
   <div class="section">
-    <div class="sec-head"><h2>광고 문구의 <em>법적 한계</em></h2><div class="sec-sub">가맹사업법 · 시행령 · 표시광고법 · 제재 사례</div></div>
+    <div class="sec-head"><h2>결과 기록과 <em>메타 품질 최적화</em></h2><div class="sec-sub">공식 문서 조건 · 가맹 모집 대입 · 기록 시트</div></div>
+
+    <div class="rb-spec">
+      <div>
+        <div class="sh">메타 「품질 잠재고객 수 극대화」 조건<small>공식 문서</small></div>
+        <dl>
+          <dt>작동 방식</dt><dd>제출 뒤 전환할 가능성이 높은 사람에게 노출<span class="fr-ref">M2</span></dd>
+          <dt>필요한 연동</dt><dd>CRM 통합용 전환 API · 인스턴트 양식과 웹사이트 양식 모두 가능<span class="fr-ref">M2</span></dd>
+          <dt>리드 규모</dt><dd><b>월 200건 이상</b><span class="fr-ref">M3</span></dd>
+          <dt>회신 주기</dt><dd>하루 1회 이상 업로드<span class="fr-ref">M3</span></dd>
+          <dt>최적화 단계</dt><dd>리드 생성 후 <b>28일 이내</b> 발생 · 전환율 1 – 40%<span class="fr-ref">M3</span></dd>
+          <dt>도입 기간</dt><dd>약 3 – 4주<span class="fr-ref">M3</span></dd>
+          <dt>메타 자체 실험</dt><dd>품질 리드당 비용 인스턴트 양식 21% · 웹사이트 양식 9.5% 낮음 · 성과 보장 없음<span class="fr-ref">M2</span></dd>
+        </dl>
+      </div>
+      <div>
+        <div class="sh">가맹 모집에 대입<small>계산 · 판단</small></div>
+        <dl>
+          <dt>최적화 단계</dt><dd>계약은 28일을 넘기는 경우가 많음 → <b>조건 충족 상담 · 상담 예약</b>이 후보</dd>
+          <dt>월 200건</dt><dd>건당 4 – 5만원이면 매체비 <b>월 800 – 1,000만원</b> 규모<span class="fr-ref">A1</span></dd>
+          <dt>그 아래 예산</dt><dd>학습 조건 미달 · 같은 기록을 사람이 매주 보고 소재 · 양식 조정</dd>
+        </dl>
+        <div class="sh" style="margin-top:20px;">예산과 무관한 공통 준비물<small>기록 시트 예시</small></div>
+        <table class="fr-t stack"><colgroup><col style="width:44%"><col style="width:26%"><col style="width:30%"></colgroup><thead><tr><th>기록 항목</th><th>입력</th><th>시점</th></tr></thead><tbody><tr><td class="k">리드 ID · 접수 시각</td><td data-l="입력"><span class="v">양식 자동</span></td><td data-l="시점"><span class="v">접수 즉시</span></td></tr><tr><td class="k">통화 연결 · 조건 충족</td><td data-l="입력"><span class="v">영업팀</span></td><td data-l="시점"><span class="v">첫 통화 당일</span></td></tr><tr><td class="k">상담 예약 · 방문</td><td data-l="입력"><span class="v">영업팀</span></td><td data-l="시점"><span class="v">발생 시</span></td></tr><tr><td class="k">계약</td><td data-l="입력"><span class="v">영업팀</span></td><td data-l="시점"><span class="v">발생 시</span></td></tr></tbody></table>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="section">
+    <div class="sec-head"><h2>소재 문구의 <em>법적 한계</em></h2><div class="sec-sub">가맹사업법 · 시행령 · 표시광고법 · 정보공개서 · 제재 사례</div></div>
 
     <div class="rb-law">
       <div><div class="lt">가맹사업법 제9조①<small>정보 제공 · 시행 2026-10-02</small></div>
@@ -687,35 +793,35 @@ table.fr-t td .s { display:block; font-size:11px; color:var(--fr-mute); margin-t
       <div><div class="lt">표시광고법 제3조①<small>온라인 모집 광고에도 적용</small></div>
         <ul><li>거짓 · 과장 / 기만 / 부당 비교 / 비방 광고 금지</li><li>2026-05 홈페이지 모집 광고 첫 제재</li></ul>
         <div class="pen">「매장 수」 · 「경쟁 브랜드 대비」 문구 근거 필요<span class="fr-ref">L9</span><span class="fr-ref">K2</span></div></div>
+      <div><div class="lt">정보공개서 개정 예고<small>공정위 · 2026-01</small></div>
+        <ul><li>예상매출 산정에 폐업 가맹점 포함</li><li>가맹점 생존율 항목 추가</li></ul>
+        <div class="pen">예고 단계 · 확정 여부 확인 필요<span class="fr-ref">K3</span></div></div>
     </div>
     <h3 class="block-t">제재 사례 2024 – 2026</h3>
-    <table class="fr-t"><thead><tr><th>공표</th><th>브랜드</th><th>매체</th><th>문제된 표시</th><th>처분</th></tr></thead><tbody><tr><td class="num">2026-05</td><td class="k">귀한족발<span class="fr-ref">K2</span></td><td>홈페이지 모집 광고</td><td>「5~6월 오픈 매장 16개」 · 실제 1곳</td><td class="num">표시광고법 · 시정명령</td></tr><tr><td class="num">2025-10</td><td class="k">프랭크버거<span class="fr-ref">K1</span></td><td>가맹안내서</td><td>「월 4천 – 8천만원」을 1개 점포 4개월로 산정</td><td class="num">과징금 1.75억원</td></tr><tr><td class="num">2025-05</td><td class="k">고수의 운전면허<span class="fr-ref">N5</span></td><td>창업안내서</td><td>예상 순수익 과장 · 수익률 기준시점 누락</td><td class="num">과징금 8,800만원</td></tr><tr><td class="num">2024-06</td><td class="k">디저트39<span class="fr-ref">N8</span></td><td>예상매출액 범위</td><td>다른 광역 점포 포함 · 114명에게 제공</td><td class="num">과징금 1.26억원</td></tr><tr><td class="num">2024-03</td><td class="k">여우愛김밥<span class="fr-ref">N10</span></td><td>가맹 정보</td><td>원가율 · 순수익을 직영 1곳 2개월로 산정</td><td class="num">과징금 2.5억원</td></tr></tbody></table>
+    <table class="fr-t stack"><colgroup><col style="width:18%"><col style="width:10%"><col style="width:15%"><col style="width:37%"><col style="width:20%"></colgroup><thead><tr><th>브랜드</th><th>공표</th><th>매체</th><th>문제된 표시</th><th>처분</th></tr></thead><tbody><tr><td class="k">귀한족발<span class="fr-ref">K2</span></td><td class="num" data-l="공표"><span class="v">2026-05</span></td><td data-l="매체"><span class="v">홈페이지 모집 광고</span></td><td data-l="문제된 표시"><span class="v">「5~6월 오픈 매장 16개」 · 실제 1곳</span></td><td class="num" data-l="처분"><span class="v">표시광고법 · 시정명령</span></td></tr><tr><td class="k">프랭크버거<span class="fr-ref">K1</span></td><td class="num" data-l="공표"><span class="v">2025-10</span></td><td data-l="매체"><span class="v">가맹안내서</span></td><td data-l="문제된 표시"><span class="v">「월 4천 – 8천만원」을 1개 점포 4개월로 산정</span></td><td class="num" data-l="처분"><span class="v">과징금 1.75억원</span></td></tr><tr><td class="k">고수의 운전면허<span class="fr-ref">N5</span></td><td class="num" data-l="공표"><span class="v">2025-05</span></td><td data-l="매체"><span class="v">창업안내서</span></td><td data-l="문제된 표시"><span class="v">예상 순수익 과장 · 수익률 기준시점 누락</span></td><td class="num" data-l="처분"><span class="v">과징금 8,800만원</span></td></tr><tr><td class="k">디저트39<span class="fr-ref">N8</span></td><td class="num" data-l="공표"><span class="v">2024-06</span></td><td data-l="매체"><span class="v">예상매출액 범위</span></td><td data-l="문제된 표시"><span class="v">다른 광역 점포 포함 · 114명에게 제공</span></td><td class="num" data-l="처분"><span class="v">과징금 1.26억원</span></td></tr><tr><td class="k">여우愛김밥<span class="fr-ref">N10</span></td><td class="num" data-l="공표"><span class="v">2024-03</span></td><td data-l="매체"><span class="v">가맹 정보</span></td><td data-l="문제된 표시"><span class="v">원가율 · 순수익을 직영 1곳 2개월로 산정</span></td><td class="num" data-l="처분"><span class="v">과징금 2.5억원</span></td></tr></tbody></table>
     <div class="fr-callout"><b>쟁점은 숫자를 쓴 사실이 아니라 근거와의 일치</b> · 제재는 「소수 점포 · 짧은 기간을 전체처럼」 · 「기준시점 · 비용 누락」 · 「매장 수 부풀림」에 집중 · 2026-10 온라인 매출 문구 사건은 심사절차종료<span class="fr-ref">N12</span></div>
     <div class="note">※ 연락 동의 · 상담 연락과 홍보 연락 동의 분리 · 필요한 항목만 수집 · 보유기간 뒤 파기 · 사전 동의 없는 광고 전화 금지(정보통신망법 제50조)<span class="fr-ref">A20</span><span class="fr-ref">K4</span></div>
 
   </div>
 
   <div class="section">
-    <div class="sec-head"><h2>인사이트 · <em>결정 게이트</em></h2><div class="sec-sub">브랜드별 제안서로 넘길 질문</div></div>
+    <div class="sec-head"><h2>브랜드별 제안서로 넘길 <em>결정 게이트</em></h2><div class="sec-sub">제안서에서 하나씩 정할 항목</div></div>
 
-    <div class="rb-ins-h"><span>인사이트 · 근거</span><span>제안서로 넘길 방향</span></div>
-    <div class="rb-ins"><div class="no">01</div><div class="tx"><div class="it">DB 단가는 정의를 고정해야 비교됨</div><div class="ev">1만 – 87만원 · 1건의 정의가 출처마다 다름</div></div><div class="so">유효 DB 정의를 대행 계약 첫 줄에</div><div class="no">02</div><div class="tx"><div class="it">부풀림은 건수 계약과 품질 기록 부재에서 생김</div><div class="ev">부재 · 단순 문의 서술 대행사 4곳 · 기록은 본사에만</div></div><div class="so">통화 결과 기록 · 회신이 품질 개선의 출발점</div><div class="no">03</div><div class="tx"><div class="it">근거를 밝힌 숫자가 드문 시장</div><div class="ev">매출 숫자 광고 140건 · 정보공개서 언급 6건</div></div><div class="so">정보공개서 범위 안의 숫자 = 법적 안전 + 신뢰</div><div class="no">04</div><div class="tx"><div class="it">예비 창업자는 여러 브랜드를 동시에 비교</div><div class="ev">다중 송출 · 포털 · 박람회 · 「본사마다 전화하기 싫다」</div></div><div class="so">우리 브랜드를 지정해 들어온 문의를 따로 집계</div><div class="no">05</div><div class="tx"><div class="it">의향 높은 접점은 작고, 큰 접점은 의향을 모름</div><div class="ev">아사 질문 글당 약 180회 · 유튜브 영상당 약 1만회</div></div><div class="so">도달은 광고로, 확인은 상담 단계에서</div></div>
-    <h3 class="block-t" style="margin-top:32px;">결정 게이트 · 브랜드별 제안서에서 다룰 항목</h3>
     <div class="rb-gate"><div class="id">G1</div><div class="q">유효 DB 정의</div><div class="o"><b>제출 / 통화 연결 / 조건 충족 / 상담 예약</b> 중 어디까지를 1건으로 셀지</div><div class="id">G2</div><div class="q">과금 구조</div><div class="o"><b>광고비 + 운영비 / 건수 / 단계별 성과</b> 중 무엇으로 계약할지</div><div class="id">G3</div><div class="q">조건 질문 범위</div><div class="o"><b>지역 · 시기 · 점포 보유 · 예산</b> 중 필수 항목 · 문의 수 감소를 얼마나 감수할지</div><div class="id">G4</div><div class="q">영업팀 기록</div><div class="o">통화 결과를 <b>누가 · 언제 · 어디에</b> 남길지 · 광고 계정 회신 여부</div><div class="id">G5</div><div class="q">숫자 문구</div><div class="o">정보공개서 범위 안에서 <b>어떤 숫자를 쓸지</b> · 법무 검수 담당</div><div class="id">G6</div><div class="q">채널 범위</div><div class="o"><b>메타 단독 / 검색 · 포털 · 박람회 병행</b> 중 첫 테스트 범위</div></div>
 
   </div>
 
   <div class="section">
     <div class="sec-head"><h2>출처 <em>인덱스</em></h2><div class="sec-sub">조회 2026-12-04</div></div>
-<div class="fr-src"><div><b>L1</b>국가법령정보센터, 가맹사업법 제9조 · <span class="g">시행 2026-10-02</span> · <a href="https://www.law.go.kr/LSW/lsLinkCommonInfo.do?lsJoLnkSeq=1026808035" target="_blank" rel="noopener">링크</a></div><div><b>L2</b>govbrief.kr, 가맹사업법 제41조(법령 미러) · <span class="g">시행 2026-10-02, 갱신 2026-11-03</span> · <a href="https://govbrief.kr/scan/009367/41/" target="_blank" rel="noopener">링크</a></div><div><b>L5</b>국가법령정보센터, 가맹사업법 시행령 제8조 · <span class="g">시행 2026-12-01</span> · <a href="https://law.go.kr/lsLinkCommonInfo.do?lspttninfSeq=124192" target="_blank" rel="noopener">링크</a></div><div><b>L9</b>국가법령정보센터, 표시광고법 제3조 · <span class="g">시행 2025-01-21</span> · <a href="https://www.law.go.kr/lsLinkProc.do?joNo=000300&lsClsCd=L&lsNm=%ED%91%9C%EC%8B%9C%E3%86%8D%EA%B4%91%EA%B3%A0%EC%9D%98+%EA%B3%B5%EC%A0%95%ED%99%94%EC%97%90+%EA%B4%80%ED%95%9C+%EB%B2%95%EB%A5%A0&mode=11" target="_blank" rel="noopener">링크</a></div><div><b>K1</b>공정위 보도자료, ㈜프랭크에프앤비 제재 · <span class="g">2025-10-31</span> · <a href="https://www.ftc.go.kr/www/selectBbsNttView.do?bordCd=3&key=12&nttSn=46574" target="_blank" rel="noopener">링크</a></div><div><b>K2</b>공정위 보도자료, ㈜귀한사람들 제재 · <span class="g">2026-05-29</span> · <a href="https://www.ftc.go.kr/www/selectBbsNttView.do?bordCd=3&key=12&nttSn=47549" target="_blank" rel="noopener">링크</a></div><div><b>K3</b>공정위 보도자료, 가맹사업법 시행령·정보공개서 표준양식 개정 예고 · <span class="g">2026-01-28</span> · <a href="https://www.ftc.go.kr/www/selectBbsNttView.do?bordCd=3&key=12&nttSn=47077" target="_blank" rel="noopener">링크</a></div><div><b>K4</b>방송미디어통신위원회, 불법 스팸 조사·단속 FAQ · <span class="g">—</span> · <a href="https://www.kcc.go.kr/user.do?page=A04100306" target="_blank" rel="noopener">링크</a></div><div><b>N5</b>연합뉴스, 고수의 운전면허 제재 · <span class="g">2025-05-25</span> · <a href="https://www.yna.co.kr/view/AKR20250523065200002" target="_blank" rel="noopener">링크</a></div><div><b>N8</b>연합뉴스, 디저트39 제재 · <span class="g">2024-06-19</span> · <a href="https://www.yna.co.kr/view/AKR20240619080900002" target="_blank" rel="noopener">링크</a></div><div><b>N10</b>연합뉴스, 여우愛김밥 제재 · <span class="g">2024-03-28</span> · <a href="https://www.yna.co.kr/view/AKR20240328061300002" target="_blank" rel="noopener">링크</a></div><div><b>N12</b>녹색경제신문, 우정소갈비 공정위 심사결과 · <span class="g">2026-10-24</span> · <a href="https://www.greened.kr/news/articleView.html?idxno=352925" target="_blank" rel="noopener">링크</a></div><div><b>M1</b>Meta for Developers, 리드 광고 만들기 · <span class="g">—</span> · <a href="https://developers.facebook.com/docs/marketing-api/guides/lead-ads/create?locale=ko_KR" target="_blank" rel="noopener">링크</a></div><div><b>P1</b>마이프차 서비스 가이드, 상담 서비스 · <span class="g">약 2026-04 갱신</span> · <a href="https://myfranchise.gitbook.io/myfchamap_service_guide/consultation-service" target="_blank" rel="noopener">링크</a></div><div><b>P6</b>프차잇다 개인정보 처리방침 · <span class="g">공고 2026-05-19</span> · <a href="https://franchiseconnect.co.kr/privacy.php" target="_blank" rel="noopener">링크</a></div><div><b>P7</b>창업플러스 이용약관 · <span class="g">시행 2026-08-19</span> · <a href="https://startuplus.kr/terms" target="_blank" rel="noopener">링크</a></div><div><b>P8</b>스타터즈 플랫폼 소개 · <span class="g">—</span> · <a href="https://starterz.kr/platform" target="_blank" rel="noopener">링크</a></div><div><b>P15</b>코엑스 프랜차이즈 박람회 사전등록 · <span class="g">—</span> · <a href="https://www.franchisecoex.co.kr/visit/preregister.php" target="_blank" rel="noopener">링크</a></div><div><b>P17</b>버거킹(㈜비케이알) 개인정보 처리방침 · <span class="g">—</span> · <a href="https://www.burgerking.co.kr/terms/pe/pe_latest.html" target="_blank" rel="noopener">링크</a></div><div><b>P18</b>공차 개인정보처리방침 · <span class="g">—</span> · <a href="https://www.gong-cha.co.kr/franchise/html/17" target="_blank" rel="noopener">링크</a></div><div><b>A1</b>AMPM 인사이트, 메타 리드폼 가맹 캠페인 · <span class="g">2025-11-14</span> · <a href="https://inside.ampm.co.kr/insight/13275" target="_blank" rel="noopener">링크</a></div><div><b>A2</b>AMPM 인사이트, 햄버거 창업 · <span class="g">2024-01-31</span> · <a href="https://inside.ampm.co.kr/insight/5074" target="_blank" rel="noopener">링크</a></div><div><b>A4</b>AMPM 인사이트, 신규 브랜드 가맹 모집 · <span class="g">2025-06-19</span> · <a href="https://inside.ampm.co.kr/insight/11245" target="_blank" rel="noopener">링크</a></div><div><b>A13</b>위픽 인사이트, 가맹 리드에서 계약까지 · <span class="g">2026-08-11</span> · <a href="https://wepick.kr/insight/franchise-lead-to-contract-funnel/" target="_blank" rel="noopener">링크</a></div><div><b>A15</b>먹스타 프랜차이즈 마케팅 · <span class="g">—(2026.04–11 사례)</span> · <a href="https://mukstar.co.kr/franchise/" target="_blank" rel="noopener">링크</a></div><div><b>A16</b>하비코 프랜차이즈 · <span class="g">—</span> · <a href="https://habico.kr/v2/franchise.html" target="_blank" rel="noopener">링크</a></div><div><b>A20</b>창업플러스 블로그, 가맹 문의 개인정보 관리 · <span class="g">2026-11-08</span> · <a href="https://startuplus.kr/blog/franchise-lead-privacy-consent" target="_blank" rel="noopener">링크</a></div><div><b>A21</b>더타임즈 마케팅랩, 가맹 모집 DB 비용 · <span class="g">2026-11-03</span> · <a href="https://marketing.thetimesplatform.com/guide/franchise-recruit-db-cost/" target="_blank" rel="noopener">링크</a></div><div><b>A22</b>MPG(아이보스 게재), 가맹 DB 사례 · <span class="g">2026-07-26</span> · <a href="https://www.i-boss.co.kr/ab-6141-71315" target="_blank" rel="noopener">링크</a></div><div><b>A23</b>문뉴컴퍼니, 창업 DB 단가 · <span class="g">2026-11-03</span> · <a href="https://moonnewcompany.co.kr/blog/startup-db-pricing-guide/" target="_blank" rel="noopener">링크</a></div><div><b>A24</b>문뉴컴퍼니, 창업 DB 업체 고르기 · <span class="g">2026-11-03</span> · <a href="https://moonnewcompany.co.kr/blog/startup-db-vendor-guide/" target="_blank" rel="noopener">링크</a></div><div><b>A27</b>커넥트리, 키워드 단가 · <span class="g">2026-04-29</span> · <a href="https://connectree.net/post74/?bmode=view&idx=20519310" target="_blank" rel="noopener">링크</a></div><div><b>A29</b>엠피플 프랜차이즈 · <span class="g">—(2023 Q4 사례)</span> · <a href="https://mpeople.kr/mpeople-original/franchise.html" target="_blank" rel="noopener">링크</a></div><div><b>A30</b>애드코퍼레이션 · <span class="g">2026-11-28</span> · <a href="https://adcorp.kr/pages/contents/post/229/" target="_blank" rel="noopener">링크</a></div><div><b>A31</b>지오테스, 가맹 영업 대행 · <span class="g">2026-09-30</span> · <a href="https://ziotes.com/posts/franchise-sales-agency/" target="_blank" rel="noopener">링크</a></div><div><b>A32</b>몰리온, 메타 광고 문의와 계약 · <span class="g">2026-10-22</span> · <a href="https://molion.co.kr/blog/%eb%a9%94%ed%83%80-%ea%b4%91%ea%b3%a0-%eb%ac%b8%ec%9d%98%eb%8a%94-%ec%98%a4%eb%8a%94%eb%8d%b0-%ea%b3%84%ec%95%bd%ec%9d%b4-%ec%95%88-%eb%90%a0-%eb%95%8c-%ec%a7%81%ec%a0%91-%ed%95%b4%eb%b3%b4%eb%8a%94/" target="_blank" rel="noopener">링크</a></div><div><b>A34</b>식스원, 프랜차이즈 홈페이지 가맹 문의 구역 · <span class="g">2026-11-29</span> · <a href="https://sixonebiz.com/blog/franchise-website-structure" target="_blank" rel="noopener">링크</a></div><div><b>A36</b>ユニークワン(유니크원), 메타 리드 광고 칼럼 · <span class="g">2026-08-27</span> · <a href="https://unique1.co.jp/column/ads/16083/" target="_blank" rel="noopener">링크</a></div><div><b>E1</b>월드전람 프랜차이즈 창업박람회 FAQ · 일정 · <span class="g">직접 확인 2026-12-04</span> · <a href="https://www.franchisecoex.co.kr/faq.php" target="_blank" rel="noopener">링크</a></div><div><b>E2</b>제일창업박람회 2027 부산 · <span class="g">직접 확인 2026-12-04</span> · <a href="https://yesexpo.co.kr/events/2027-busan-8" target="_blank" rel="noopener">링크</a></div><div><b>E3</b>IFS 프랜차이즈 창업 · 산업 박람회 · <span class="g">직접 확인 2026-12-04</span> · <a href="https://www.ifskorea.co.kr/hub/ko-kr.html" target="_blank" rel="noopener">링크</a></div><div><b>E4</b>한국프랜차이즈산업협회 부산울산경남지회 공지 · 창업 기초교육 · <span class="g">2026</span> · <a href="https://www.kfabug.or.kr/board/notice" target="_blank" rel="noopener">링크</a></div><div><b>E5</b>기업마당 · 2025 신사업창업사관학교 모집 공고 · <span class="g">2025-03-04</span> · <a href="https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000105562" target="_blank" rel="noopener">링크</a></div><div><b>C1</b>아이보스 질문답변, 「프랜차이즈 창업DB퀄리티 문의」 · <span class="g">2025-05-21</span> · <a href="https://www.i-boss.co.kr/ab-2110-29721" target="_blank" rel="noopener">링크</a></div></div>
-    <div class="note">※ A = 대행사 · 업체 공개 자료(자기 사례라 이해관계 있음) · P = 플랫폼 공시 · L · K = 법령 · 공정위 · C = 커뮤니티 · 메타 광고 라이브러리 · 네이버 카페 · 유튜브는 2026-12-04 직접 수집 · 원자료 = 히즈 리서치 R1 · R2</div>
+<div class="fr-src"><div><b>D2</b>메타 광고 라이브러리 · 가맹본부 대상 대행 · 영업 광고 7곳 + 비교 상담형 1곳 · <span class="g">직접 수집 2026-12-04</span> · <a href="https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=KR&q=%EA%B0%80%EB%A7%B9" target="_blank" rel="noopener">링크</a></div><div><b>D3</b>메타 광고 라이브러리 · 가맹 모집 광고 400건 재분류 · <span class="g">직접 수집 2026-12-04</span> · <a href="https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=KR&q=%EA%B0%80%EB%A7%B9%EB%AC%B8%EC%9D%98" target="_blank" rel="noopener">링크</a></div><div><b>L1</b>국가법령정보센터, 가맹사업법 제9조 · <span class="g">시행 2026-10-02</span> · <a href="https://www.law.go.kr/LSW/lsLinkCommonInfo.do?lsJoLnkSeq=1026808035" target="_blank" rel="noopener">링크</a></div><div><b>L2</b>govbrief.kr, 가맹사업법 제41조(법령 미러) · <span class="g">시행 2026-10-02, 갱신 2026-11-03</span> · <a href="https://govbrief.kr/scan/009367/41/" target="_blank" rel="noopener">링크</a></div><div><b>L5</b>국가법령정보센터, 가맹사업법 시행령 제8조 · <span class="g">시행 2026-12-01</span> · <a href="https://law.go.kr/lsLinkCommonInfo.do?lspttninfSeq=124192" target="_blank" rel="noopener">링크</a></div><div><b>L9</b>국가법령정보센터, 표시광고법 제3조 · <span class="g">시행 2025-01-21</span> · <a href="https://www.law.go.kr/lsLinkProc.do?joNo=000300&lsClsCd=L&lsNm=%ED%91%9C%EC%8B%9C%E3%86%8D%EA%B4%91%EA%B3%A0%EC%9D%98+%EA%B3%B5%EC%A0%95%ED%99%94%EC%97%90+%EA%B4%80%ED%95%9C+%EB%B2%95%EB%A5%A0&mode=11" target="_blank" rel="noopener">링크</a></div><div><b>K1</b>공정위 보도자료, ㈜프랭크에프앤비 제재 · <span class="g">2025-10-31</span> · <a href="https://www.ftc.go.kr/www/selectBbsNttView.do?bordCd=3&key=12&nttSn=46574" target="_blank" rel="noopener">링크</a></div><div><b>K2</b>공정위 보도자료, ㈜귀한사람들 제재 · <span class="g">2026-05-29</span> · <a href="https://www.ftc.go.kr/www/selectBbsNttView.do?bordCd=3&key=12&nttSn=47549" target="_blank" rel="noopener">링크</a></div><div><b>K3</b>공정위 보도자료, 가맹사업법 시행령·정보공개서 표준양식 개정 예고 · <span class="g">2026-01-28</span> · <a href="https://www.ftc.go.kr/www/selectBbsNttView.do?bordCd=3&key=12&nttSn=47077" target="_blank" rel="noopener">링크</a></div><div><b>K4</b>방송미디어통신위원회, 불법 스팸 조사·단속 FAQ · <span class="g">—</span> · <a href="https://www.kcc.go.kr/user.do?page=A04100306" target="_blank" rel="noopener">링크</a></div><div><b>N5</b>연합뉴스, 고수의 운전면허 제재 · <span class="g">2025-05-25</span> · <a href="https://www.yna.co.kr/view/AKR20250523065200002" target="_blank" rel="noopener">링크</a></div><div><b>N8</b>연합뉴스, 디저트39 제재 · <span class="g">2024-06-19</span> · <a href="https://www.yna.co.kr/view/AKR20240619080900002" target="_blank" rel="noopener">링크</a></div><div><b>N10</b>연합뉴스, 여우愛김밥 제재 · <span class="g">2024-03-28</span> · <a href="https://www.yna.co.kr/view/AKR20240328061300002" target="_blank" rel="noopener">링크</a></div><div><b>N12</b>녹색경제신문, 우정소갈비 공정위 심사결과 · <span class="g">2026-10-24</span> · <a href="https://www.greened.kr/news/articleView.html?idxno=352925" target="_blank" rel="noopener">링크</a></div><div><b>M1</b>Meta for Developers, 리드 광고 만들기 · <span class="g">—</span> · <a href="https://developers.facebook.com/docs/marketing-api/guides/lead-ads/create?locale=ko_KR" target="_blank" rel="noopener">링크</a></div><div><b>M2</b>Meta 비즈니스 도움말 · 리드 광고의 성과 목표 · <span class="g">조회 2026-12-04</span> · <a href="https://www.facebook.com/business/help/782657799338685" target="_blank" rel="noopener">링크</a></div><div><b>M3</b>Meta for Developers · Conversions API for CRM integration · <span class="g">2025-12-17</span> · <a href="https://developers.facebook.com/docs/marketing-api/conversions-api/conversion-leads-integration/" target="_blank" rel="noopener">링크</a></div><div><b>P1</b>마이프차 서비스 가이드, 상담 서비스 · <span class="g">약 2026-04 갱신</span> · <a href="https://myfranchise.gitbook.io/myfchamap_service_guide/consultation-service" target="_blank" rel="noopener">링크</a></div><div><b>P6</b>프차잇다 개인정보 처리방침 · <span class="g">공고 2026-05-19</span> · <a href="https://franchiseconnect.co.kr/privacy.php" target="_blank" rel="noopener">링크</a></div><div><b>P7</b>창업플러스 이용약관 · <span class="g">시행 2026-08-19</span> · <a href="https://startuplus.kr/terms" target="_blank" rel="noopener">링크</a></div><div><b>P8</b>스타터즈 플랫폼 소개 · <span class="g">—</span> · <a href="https://starterz.kr/platform" target="_blank" rel="noopener">링크</a></div><div><b>P9</b>스타터즈 · <span class="g">—</span> · <a href="https://starterz.kr/" target="_blank" rel="noopener">링크</a></div><div><b>P15</b>코엑스 프랜차이즈 박람회 사전등록 · <span class="g">—</span> · <a href="https://www.franchisecoex.co.kr/visit/preregister.php" target="_blank" rel="noopener">링크</a></div><div><b>P17</b>버거킹(㈜비케이알) 개인정보 처리방침 · <span class="g">—</span> · <a href="https://www.burgerking.co.kr/terms/pe/pe_latest.html" target="_blank" rel="noopener">링크</a></div><div><b>P18</b>공차 개인정보처리방침 · <span class="g">—</span> · <a href="https://www.gong-cha.co.kr/franchise/html/17" target="_blank" rel="noopener">링크</a></div><div><b>A1</b>AMPM 인사이트, 메타 리드폼 가맹 캠페인 · <span class="g">2025-11-14</span> · <a href="https://inside.ampm.co.kr/insight/13275" target="_blank" rel="noopener">링크</a></div><div><b>A2</b>AMPM 인사이트, 햄버거 창업 · <span class="g">2024-01-31</span> · <a href="https://inside.ampm.co.kr/insight/5074" target="_blank" rel="noopener">링크</a></div><div><b>A4</b>AMPM 인사이트, 신규 브랜드 가맹 모집 · <span class="g">2025-06-19</span> · <a href="https://inside.ampm.co.kr/insight/11245" target="_blank" rel="noopener">링크</a></div><div><b>A10</b>위픽(아이보스 게재), 가맹 DB 성과형 · <span class="g">2025-02-19</span> · <a href="https://www.i-boss.co.kr/ab-2987-393115" target="_blank" rel="noopener">링크</a></div><div><b>A13</b>위픽 인사이트, 가맹 리드에서 계약까지 · <span class="g">2026-08-11</span> · <a href="https://wepick.kr/insight/franchise-lead-to-contract-funnel/" target="_blank" rel="noopener">링크</a></div><div><b>A15</b>먹스타 프랜차이즈 마케팅 · <span class="g">—(2026.04–11 사례)</span> · <a href="https://mukstar.co.kr/franchise/" target="_blank" rel="noopener">링크</a></div><div><b>A16</b>하비코 프랜차이즈 · <span class="g">—</span> · <a href="https://habico.kr/v2/franchise.html" target="_blank" rel="noopener">링크</a></div><div><b>A19</b>창업플러스 블로그, 가맹 확장 · <span class="g">2026-11-08</span> · <a href="https://startuplus.kr/blog/franchise-expansion-allinone" target="_blank" rel="noopener">링크</a></div><div><b>A20</b>창업플러스 블로그, 가맹 문의 개인정보 관리 · <span class="g">2026-11-08</span> · <a href="https://startuplus.kr/blog/franchise-lead-privacy-consent" target="_blank" rel="noopener">링크</a></div><div><b>A21</b>더타임즈 마케팅랩, 가맹 모집 DB 비용 · <span class="g">2026-11-03</span> · <a href="https://marketing.thetimesplatform.com/guide/franchise-recruit-db-cost/" target="_blank" rel="noopener">링크</a></div><div><b>A22</b>MPG(아이보스 게재), 가맹 DB 사례 · <span class="g">2026-07-26</span> · <a href="https://www.i-boss.co.kr/ab-6141-71315" target="_blank" rel="noopener">링크</a></div><div><b>A23</b>문뉴컴퍼니, 창업 DB 단가 · <span class="g">2026-11-03</span> · <a href="https://moonnewcompany.co.kr/blog/startup-db-pricing-guide/" target="_blank" rel="noopener">링크</a></div><div><b>A24</b>문뉴컴퍼니, 창업 DB 업체 고르기 · <span class="g">2026-11-03</span> · <a href="https://moonnewcompany.co.kr/blog/startup-db-vendor-guide/" target="_blank" rel="noopener">링크</a></div><div><b>A27</b>커넥트리, 키워드 단가 · <span class="g">2026-04-29</span> · <a href="https://connectree.net/post74/?bmode=view&idx=20519310" target="_blank" rel="noopener">링크</a></div><div><b>A29</b>엠피플 프랜차이즈 · <span class="g">—(2023 Q4 사례)</span> · <a href="https://mpeople.kr/mpeople-original/franchise.html" target="_blank" rel="noopener">링크</a></div><div><b>A30</b>애드코퍼레이션 · <span class="g">2026-11-28</span> · <a href="https://adcorp.kr/pages/contents/post/229/" target="_blank" rel="noopener">링크</a></div><div><b>A31</b>지오테스, 가맹 영업 대행 · <span class="g">2026-09-30</span> · <a href="https://ziotes.com/posts/franchise-sales-agency/" target="_blank" rel="noopener">링크</a></div><div><b>A34</b>식스원, 프랜차이즈 홈페이지 가맹 문의 구역 · <span class="g">2026-11-29</span> · <a href="https://sixonebiz.com/blog/franchise-website-structure" target="_blank" rel="noopener">링크</a></div><div><b>E1</b>월드전람 프랜차이즈 창업박람회 FAQ · 일정 · <span class="g">직접 확인 2026-12-04</span> · <a href="https://www.franchisecoex.co.kr/faq.php" target="_blank" rel="noopener">링크</a></div><div><b>E2</b>제일창업박람회 2027 부산 · <span class="g">직접 확인 2026-12-04</span> · <a href="https://yesexpo.co.kr/events/2027-busan-8" target="_blank" rel="noopener">링크</a></div><div><b>E3</b>IFS 프랜차이즈 창업 · 산업 박람회 · <span class="g">직접 확인 2026-12-04</span> · <a href="https://www.ifskorea.co.kr/hub/ko-kr.html" target="_blank" rel="noopener">링크</a></div><div><b>E4</b>한국프랜차이즈산업협회 부산울산경남지회 공지 · 창업 기초교육 · <span class="g">2026</span> · <a href="https://www.kfabug.or.kr/board/notice" target="_blank" rel="noopener">링크</a></div><div><b>E5</b>기업마당 · 2025 신사업창업사관학교 모집 공고 · <span class="g">2025-03-04</span> · <a href="https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000105562" target="_blank" rel="noopener">링크</a></div><div><b>C1</b>아이보스 질문답변, 「프랜차이즈 창업DB퀄리티 문의」 · <span class="g">2025-05-21</span> · <a href="https://www.i-boss.co.kr/ab-2110-29721" target="_blank" rel="noopener">링크</a></div></div>
+    <div class="note">※ D = 히즈 직접 수집 · A = 대행사 · 업체 공개 자료(자기 사례라 이해관계 있음) · P = 플랫폼 공시 · M = 메타 공식 문서 · L · K · N = 법령 · 공정위 · C = 커뮤니티 · 메타 광고 라이브러리 · 네이버 카페 · 유튜브는 2026-12-04 직접 수집 · 원자료 = 히즈 리서치 R1 · R2 · R3</div>
 
   </div>
 
   <div class="footer">
     <div class="brand">BRANDRISE</div>
-    가맹 모집 광고 리서치북 v1 · 2026. 12. 04 · 위드런 공통 자료<br>
-    메타 광고 라이브러리 · 네이버 카페 · 유튜브 = 직접 수집 · 법령 · 공정위 = 1차 자료 · 대행사 수치 = 업체 공개 사례
+    가맹 모집 광고 리서치북 v2 · 2026. 12. 04 · 위드런 공통 자료<br>
+    메타 광고 라이브러리 · 네이버 카페 · 유튜브 = 직접 수집 · 법령 · 공정위 · 메타 = 1차 자료 · 대행사 수치 = 업체 공개 사례
   </div>
 
 </div>
