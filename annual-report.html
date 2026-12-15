@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>댄싱컵 × 브랜드라이즈 · 2026 연간 운영 보고서 · 2027 운영 전략</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  /* 미례국밥 annual-v4(브랜드라이즈 보고서 톤)과 같은 토큰 · 차트 색도 토큰으로만 */
+  --ink:#1a1b18; --sub:#636569; --faint:#9aa0a6; --line:#e8edf1; --paper:#fdfdfb; --plate:#f4f7f9;
+  --accent:#EA580C; --peach:#FDBA8C; --dark:#0D0D0D; --mark:#FDD9BF; --bar-ink:#9a6b4a; --on-dark:#fdfdfb;
+  --font:'Noto Sans KR',-apple-system,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;
+  --fs-hero:clamp(40px,5.6vw,72px); --fs-h1:clamp(32px,3.6vw,44px); --fs-h2:clamp(26px,2.6vw,32px);
+  --fs-h3:21px; --fs-lead:19px; --fs-body:17px; --fs-small:15px; --fs-cap:14px; --fs-num:clamp(44px,5vw,60px);
+  --s1:8px; --s2:16px; --s3:24px; --s4:32px; --s5:48px; --s6:64px; --s7:96px; --s8:128px;
+  --measure:700px; --wide:1120px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{font-family:var(--font);font-size:var(--fs-body);line-height:1.75;color:var(--ink);background:var(--paper);
+  word-break:keep-all;overflow-wrap:break-word;-webkit-font-smoothing:antialiased;font-feature-settings:"tnum" 1}
+h1,h2,h3{color:var(--ink)}
+.nw{white-space:nowrap}
+h1{font-size:var(--fs-hero);line-height:1.15;font-weight:800;letter-spacing:-.03em}
+h2{font-size:var(--fs-h2);line-height:1.32;font-weight:800;letter-spacing:-.025em;max-width:820px;text-wrap:balance}
+h3{font-size:var(--fs-h3);line-height:1.45;font-weight:700;letter-spacing:-.015em}
+b,strong{font-weight:700}
+.mk{background:linear-gradient(transparent 60%,var(--mark) 60%);padding:0 .08em}
+a{color:inherit}
+
+.top{position:sticky;top:0;z-index:10;background:var(--dark)}
+.top .in{max-width:var(--wide);margin:0 auto;padding:0 var(--s4);height:56px;display:flex;align-items:center;justify-content:space-between;font-size:var(--fs-small)}
+.top .brand{font-weight:500;color:var(--on-dark);display:flex;align-items:center;gap:16px}
+.top .brand b{color:var(--accent);font-weight:700;letter-spacing:.05em}
+.top .brand i{width:1px;height:20px;background:rgba(255,255,255,.15)}
+.top .act{display:flex;gap:var(--s3);align-items:center}
+.top a,.top button{font:inherit;color:rgba(255,255,255,.75);text-decoration:none;background:none;border:0;cursor:pointer}
+.top button{background:var(--accent);color:var(--on-dark);font-weight:700;padding:7px 16px;border-radius:2px}
+
+.wrap{max-width:var(--wide);margin:0 auto;padding:0 var(--s4)}
+.hero{padding:var(--s7) 0 var(--s6)}
+.hero .who{font-size:var(--fs-small);color:var(--sub);font-weight:700}
+.hero h1{margin-top:var(--s2)}
+.hero h1 span{color:var(--accent)}
+.lead{font-size:var(--fs-lead);line-height:1.7;color:var(--sub);max-width:var(--measure);margin-top:var(--s3);text-wrap:pretty}
+.lead b{color:var(--ink)}
+.meta{display:grid;grid-template-columns:repeat(4,1fr);margin-top:var(--s5);border-top:1px solid var(--line)}
+.meta div{padding:var(--s2) var(--s3) var(--s2) 0;font-size:var(--fs-small)}
+.meta div+div{padding-left:var(--s3);border-left:1px solid var(--line)}
+.meta dt{color:var(--sub)} .meta dd{font-weight:700}
+.toc{display:flex;flex-wrap:wrap;gap:var(--s1) var(--s3);margin-top:var(--s4);font-size:var(--fs-small)}
+.toc a{color:var(--sub);text-decoration:none} .toc a b{color:var(--ink);margin-right:6px}
+
+.part{padding:var(--s7) 0 0;border-top:1px solid var(--line)}
+.part p{font-size:var(--fs-small);color:var(--accent);font-weight:800;letter-spacing:.04em}
+.part h2{font-size:var(--fs-h1);margin-top:var(--s1)}
+
+.sec{padding:var(--s7) 0;border-top:1px solid var(--line)}
+.part+.sec{border-top:0;padding-top:var(--s6)}
+.sec .no{font-size:var(--fs-small);color:var(--sub);font-weight:700;margin-bottom:var(--s2)}
+.sec .no b{color:var(--accent);font-weight:900;margin-right:10px}
+.sec .lead{margin-top:var(--s2)}
+.body{margin-top:var(--s5)}
+.body+.lead{margin-top:var(--s4)}
+.note{font-size:var(--fs-cap);color:var(--sub);line-height:1.65;margin-top:var(--s3);max-width:900px}
+
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.kpi{padding:var(--s3) var(--s3) var(--s3) 0;border-bottom:1px solid var(--line)}
+.kpi:not(:nth-child(4n+1)){padding-left:var(--s3);border-left:1px solid var(--line)}
+.kpi .v{font-size:var(--fs-num);font-weight:800;letter-spacing:-.04em;line-height:1.05}
+.kpi .v small{font-size:.42em;letter-spacing:-.01em;margin-left:2px}
+.kpi .k{margin-top:var(--s1);font-size:var(--fs-small);font-weight:700}
+.kpi .d{font-size:var(--fs-small);color:var(--sub);line-height:1.55;margin-top:2px}
+.kpis.k3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.kpi .kr{font-size:var(--fs-small);font-weight:700;color:var(--accent);margin-bottom:var(--s1)}
+.kpis.k3 .kpi:not(:nth-child(4n+1)){padding-left:0;border-left:0}
+.kpis.k3 .kpi:not(:nth-child(3n+1)){padding-left:var(--s3);border-left:1px solid var(--line)}
+
+.cw{margin-top:var(--s2)}
+.chart{display:block;width:100%;height:auto}
+.chart .cb{fill:var(--mark)}
+.chart .cl{stroke:var(--accent)}
+.chart .cp{fill:var(--paper);stroke:var(--accent)}
+.chart .cv{font-size:15px;font-weight:700;fill:var(--bar-ink);text-anchor:middle}
+.chart .cm{font-size:18px;font-weight:800;fill:var(--ink);text-anchor:middle}
+.chart .ct{font-size:14px;fill:var(--sub);text-anchor:middle}
+.chart .lv{font-size:18px;font-weight:800;fill:var(--accent);text-anchor:middle}
+.lg{display:flex;flex-wrap:wrap;align-items:center;gap:8px 20px;font-size:var(--fs-small);color:var(--sub);margin-top:var(--s3)}
+.lg i{display:inline-block;width:16px;height:16px;margin-right:-12px}
+.lg .lb{background:var(--mark)} .lg .ll{background:var(--accent);height:4px}
+
+table{border-collapse:collapse;width:100%;font-size:var(--fs-small);font-variant-numeric:tabular-nums}
+th,td{padding:14px 16px 14px 0;border-bottom:1px solid var(--line);text-align:left;vertical-align:top;line-height:1.6}
+th+th,td+td{padding-left:16px}
+thead th{font-size:var(--fs-cap);font-weight:700;color:var(--sub);border-bottom:1px solid var(--ink)}
+td.n,th.n{text-align:right;white-space:nowrap}
+td.it{font-weight:700;white-space:nowrap}
+td.it span{display:block;font-weight:400;color:var(--sub);font-size:var(--fs-cap)}
+tr.sum td{background:var(--plate);font-weight:700}
+tr.sum td:first-child{padding-left:12px}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.tt td{vertical-align:middle}
+.tt td:nth-child(3){white-space:nowrap}
+.tt td.th{width:72px;padding-right:0}
+.tt td.th img{display:block;width:56px;height:76px;object-fit:cover;border-radius:2px;background:var(--plate)}
+
+.rows>div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:var(--s5);padding:var(--s4) 0;border-bottom:1px solid var(--line)}
+.rows>div:first-child{border-top:1px solid var(--line)}
+.rows h3+p{margin-top:var(--s1);color:var(--sub);font-size:var(--fs-small)}
+.rows .kp{margin-top:var(--s2);font-size:var(--fs-small);font-weight:700;color:var(--accent)}
+.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--s3)}
+.nums b{display:block;font-size:28px;font-weight:800;letter-spacing:-.03em;line-height:1.2}
+.nums span{font-size:var(--fs-cap);color:var(--sub);line-height:1.45;display:block;margin-top:4px}
+
+.ins{border-top:1px solid var(--line)}
+.ins>div{display:grid;grid-template-columns:64px minmax(0,1fr);gap:var(--s3);padding:var(--s5) 0;border-bottom:1px solid var(--line)}
+.ins>div:last-child{border-bottom:0}
+.ins .ix{font-size:32px;font-weight:900;letter-spacing:-.03em;line-height:1.2;color:var(--accent)}
+.ins p{margin-top:var(--s2);max-width:var(--measure)}
+.ins .nx{margin-top:var(--s2);font-weight:700}
+.ins .nx::before{content:'2027년엔 ';color:var(--accent)}
+.ins table{margin-top:var(--s3);max-width:var(--measure)}
+
+.vision{background:var(--dark);color:var(--on-dark);border-radius:2px;padding:var(--s5);font-size:clamp(26px,3.2vw,38px);font-weight:900;letter-spacing:-.03em;line-height:1.4;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.vision em{font-style:normal;color:var(--peach)}
+
+.path{margin-top:var(--s5);border-top:1px solid var(--ink)}
+.path>div{display:grid;grid-template-columns:180px minmax(0,1fr);gap:var(--s4);padding:var(--s4) var(--s3);border-bottom:1px solid var(--line)}
+.path>.on{background:var(--plate)}
+.path>.gate{box-shadow:inset 3px 0 0 var(--accent)}
+.path .ol{font-size:var(--fs-h3);font-weight:800;line-height:1.3;color:var(--ink)}
+.path .ol span{display:block;margin-top:4px;font-size:var(--fs-small);font-weight:700;color:var(--sub)}
+.path .on .ol span,.path .gate .ol span{color:var(--accent)}
+.path dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 var(--s4);margin-top:var(--s2);font-size:var(--fs-small);line-height:1.6}
+.path dl div{display:grid;grid-template-columns:76px minmax(0,1fr);gap:var(--s2);padding:var(--s1) 0;border-top:1px solid var(--line)}
+.path dt{color:var(--sub);font-weight:700}
+.path .gate ul{list-style:none;display:flex;flex-wrap:wrap;gap:var(--s1) var(--s5);margin-top:var(--s2);font-size:var(--fs-body)}
+.path .gate li b{color:var(--accent);margin-right:6px}
+table.nar{max-width:760px}
+.sub .layers{margin-top:var(--s2);border-top:1px solid var(--ink)}
+
+.steps{display:grid;grid-template-columns:repeat(3,1fr);margin-top:var(--s5);border-top:1px solid var(--line)}
+.steps div{padding:var(--s3) var(--s3) var(--s3) 0;border-bottom:1px solid var(--line)}
+.steps div+div{padding-left:var(--s3);border-left:1px solid var(--line)}
+.steps p{font-size:var(--fs-small);color:var(--sub)}
+.steps h3{margin-top:4px}
+.steps div p+h3+p{margin-top:var(--s1);color:var(--ink)}
+.steps .on{background:var(--plate)}
+
+.layers{margin-top:var(--s6)}
+.layers>div{display:grid;grid-template-columns:180px minmax(0,1fr) 170px;gap:var(--s3);padding:var(--s3) 0;border-bottom:1px solid var(--line);align-items:baseline}
+.layers .lp{text-align:right;font-size:var(--fs-small);color:var(--sub)}
+.layers .lp b{display:block;color:var(--ink);font-size:var(--fs-body)}
+.layers .new h3::after{content:'새로 추가';font-size:var(--fs-cap);font-weight:700;color:var(--accent);margin-left:8px}
+
+.list{max-width:var(--measure);padding-left:1.2em}
+.list li{margin-top:var(--s1)}
+.list li::marker{color:var(--accent)}
+.sub{margin-top:var(--s5)}
+.sub h3{margin-bottom:var(--s1)}
+.funnel{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);margin-top:var(--s2)}
+.funnel div{padding:var(--s2) var(--s2) var(--s2) 0;border-bottom:1px solid var(--line);font-weight:700}
+.funnel div+div{padding-left:var(--s2);border-left:1px solid var(--line)}
+.funnel span{display:block;font-size:var(--fs-cap);color:var(--sub);font-weight:700}
+.funnel .on{background:var(--plate)}
+
+.cal{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line)}
+.cal>div{padding:var(--s3) var(--s3) var(--s3) 0;border-bottom:1px solid var(--line)}
+.cal>div+div{padding-left:var(--s3);border-left:1px solid var(--line)}
+.cal p{font-size:var(--fs-small);color:var(--sub);font-weight:700}
+.cal ul{list-style:none;margin-top:var(--s2);font-size:var(--fs-small)}
+.cal li{padding:4px 0}
+.cal li.f{font-weight:700}
+
+.sec.next{background:var(--dark);color:var(--on-dark);padding:var(--s6) var(--s5);border-radius:2px;border:0;margin-bottom:var(--s5);-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.next h2{color:var(--on-dark)}
+.next .no{color:var(--peach)}
+.next ol{max-width:var(--measure);padding-left:1.2em;margin-top:var(--s4);color:rgba(255,255,255,.85)}
+.next li{margin-top:var(--s2)}
+.next li b{color:var(--on-dark)}
+.foot{padding:var(--s5) 0 var(--s7);border-top:1px solid var(--line);font-size:var(--fs-cap);color:var(--sub)}
+.foot b{color:var(--accent);letter-spacing:.08em}
+
+@media (max-width:720px){
+  :root{--fs-body:16px;--fs-lead:17px}
+  .wrap,.top .in{padding:0 var(--s3)}
+  .top .brand{font-size:0;gap:0} .top .brand b{font-size:var(--fs-cap)} .top .brand i{display:none}
+  .vision{padding:var(--s4) var(--s3)}
+  .sec.next{padding:var(--s5) var(--s3)}
+  .hero{padding:var(--s6) 0 var(--s5)}
+  .sec{padding:var(--s6) 0}
+  .part{padding-top:var(--s6)}
+  .meta{grid-template-columns:1fr 1fr}
+  .meta div:nth-child(3){padding-left:0;border-left:0}
+  .meta div{border-bottom:1px solid var(--line)}
+  .kpis,.kpis.k3{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .kpi:not(:nth-child(4n+1)),.kpis.k3 .kpi:not(:nth-child(3n+1)){padding-left:0;border-left:0}
+  .kpis .kpi:nth-child(2n),.kpis.k3 .kpi:nth-child(2n){padding-left:var(--s2);border-left:1px solid var(--line)}
+  .kpi .v{font-size:34px}
+  .kpis.k3{grid-template-columns:1fr}
+  .kpis.k3 .kpi:nth-child(2n){padding-left:0;border-left:0}
+  .rows>div{grid-template-columns:1fr;gap:var(--s3)}
+  .nums{gap:var(--s2)}
+  .nums b{font-size:22px}
+  .ins>div{grid-template-columns:1fr;gap:var(--s1);padding:var(--s4) 0}
+  .path>div{grid-template-columns:1fr;gap:var(--s2);padding:var(--s3) var(--s2)}
+  .path dl{grid-template-columns:1fr}
+  .path .gate ul{flex-direction:column}
+  .steps,.cal{grid-template-columns:1fr}
+  .steps div+div,.cal>div+div{padding-left:0;border-left:0}
+  .steps div,.cal>div{padding-left:0}
+  .steps .on{padding-left:var(--s2)}
+  .layers>div{grid-template-columns:1fr;gap:var(--s1)}
+  .layers .lp{text-align:left}
+  .funnel{grid-template-columns:1fr 1fr}
+  .funnel div:nth-child(3){padding-left:0;border-left:0}
+  .tw table{min-width:600px}
+  .chart{min-width:760px}
+  br.d{display:none}
+}
+@media print{
+  .top{display:none} .sec{padding:var(--s5) 0;break-inside:avoid-page} h2,h3{break-after:avoid}
+  .funnel .on,.path .on,tr.sum td{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+
+</style>
+</head>
+<body>
+<div class="top"><div class="in">
+  <div class="brand"><b>BRANDRISE</b><i></i>댄싱컵 · 2026 연간 운영 보고서 · 2027 운영 전략</div>
+  <div class="act"><a href="dec-plan.html">12월 플랜으로</a><button type="button" onclick="window.print()">PDF 저장</button></div>
+</div></div>
+
+<div class="wrap">
+<header class="hero">
+  <p class="who">댄싱컵 × 브랜드라이즈</p>
+  <h1>2026 연간 운영 보고서<br><span>2027 운영 전략</span></h1>
+  <p class="lead">4월 킥오프부터 11월까지의 결과를 숫자로 정리하고, 2027년 방향을 두 가지 안으로 그렸습니다.</p>
+  <dl class="meta">
+    <div><dt>수신</dt><dd>(주)위드런 · 댄싱컵</dd></div>
+    <div><dt>결산 기간</dt><dd>2026.4.15~11.30</dd></div>
+    <div><dt>작성</dt><dd>브랜드라이즈 by HIZ</dd></div>
+    <div><dt>기준일</dt><dd>2026.12.14</dd></div>
+  </dl>
+  <nav class="toc"><a href="#s1"><b>1</b>한눈에</a><a href="#s2"><b>2</b>월별 흐름</a><a href="#s3"><b>3</b>액션별 성과</a><a href="#s4"><b>4</b>메뉴별 결산</a><a href="#s5"><b>5</b>올해 확인된 것</a><a href="#s6"><b>6</b>2027 그림</a><a href="#s7"><b>7</b>가맹 광고 전략</a><a href="#s8"><b>8</b>2027 캘린더</a></nav>
+</header>
+
+<div class="part"><p>1부</p><h2>2026 결산</h2></div>
+
+<section class="sec" id="s1">
+  <p class="no"><b>1</b>2026 한눈에</p>
+  <h2>4월 킥오프의 약속은 <br class="d">'라떼 맛집 댄싱컵'이었습니다. <br class="d">'댄싱컵 딥라떼' 검색은 <span class="mk">2.7배</span>가 됐고, <br class="d">그 검색 결과 상위 <span class="mk">30개 중 29개</span>가 댄싱컵 글입니다</h2>
+  <div class="body kpis k3">
+    <div class="kpi"><p class="kr">메뉴 인지</p><div class="v">490</div><div class="k">'댄싱컵 딥라떼' 월 검색량</div><div class="d"><span class="nw">5월 180에서</span> <span class="nw">11월 2.7배</span> · <span class="nw">최고 840(9월)</span></div></div>
+    <div class="kpi"><p class="kr">광고 반응</p><div class="v">48<small>만 명</small></div><div class="k">메타 광고 도달(중복 제거)</div><div class="d"><span class="nw">클릭 58,774</span> · <span class="nw">클릭당 98원</span></div></div>
+    <div class="kpi"><p class="kr">검색 장악</p><div class="v">29<small>/30</small></div><div class="k">'댄싱컵 딥라떼' 블로그 상위 30</div><div class="d"><span class="nw">'댄싱컵 오트 딥라떼'는 30/30</span> · <span class="nw">12/14 확인</span></div></div>
+  </div>
+  <div class="body tw">
+  <table>
+    <thead><tr><th>첫 측정(5월)에서 본 것</th><th class="n">5월</th><th class="n">11월</th><th>변화</th></tr></thead>
+    <tbody>
+      <tr><td class="it">'댄싱컵 딥라떼' 월 검색량</td><td class="n">180</td><td class="n"><b>490</b></td><td>2.7배 · 9월 840이 최고</td></tr>
+      <tr><td class="it">'댄싱컵' 월 검색량</td><td class="n">13,800</td><td class="n"><b>12,160</b></td><td>-12% · 9월 16,140이 최고</td></tr>
+      <tr><td class="it">인스타 팔로워</td><td class="n">2,490</td><td class="n"><b>3,000</b></td><td>+510명</td></tr>
+      <tr><td class="it">X 팔로워</td><td class="n">0</td><td class="n"><b>678</b></td><td>5월 개설 · 9~11월 이벤트 6회</td></tr>
+      <tr><td class="it">블로그 체험단 후기</td><td class="n">0</td><td class="n"><b>230건</b></td><td>6월 시작 · 13개 매장</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div class="body kpis">
+    <div class="kpi"><div class="v">4,100<small>만</small></div><div class="k">5~11월 운영비</div><div class="d"><span class="nw">월 500 · 신메뉴 캠페인</span> <span class="nw">200 × 3회</span></div></div>
+    <div class="kpi"><div class="v">574<small>만</small></div><div class="k">메타 광고 집행</div><div class="d"><span class="nw">노출 95.8만</span> · <span class="nw">클릭당 5월 148원</span> <span class="nw">→ 8월 65원</span></div></div>
+    <div class="kpi"><div class="v">45<small>명</small></div><div class="k">인플루언서</div><div class="d"><span class="nw">5~11월 매달 섭외</span> · <span class="nw">전원 광고 소재로</span></div></div>
+    <div class="kpi"><div class="v">230<small>건</small></div><div class="k">블로그 체험단 후기</div><div class="d"><span class="nw">13개 매장</span> · <span class="nw">'댄싱컵+메뉴' 키워드</span></div></div>
+  </div>
+  <p class="note">검색량은 첫 측정 주(5월 둘째 주)와 11월 셋째 주를 비교했습니다 · 검색량 = 네이버 월간 검색량(PC+모바일), 공유 시트 대시보드 주별 측정 · 팔로워 = 같은 대시보드 11월 넷째 주 · 블로그 상위 30 = 네이버 블로그 탭 관련도순 30개 중 댄싱컵이 들어간 글 · 메타 = 5/1~11/30 히즈 운영 계정 실집행 · 블로그 후기 = 6~11월분 발행(12/10 기준) · 운영비 = 월별 확정 견적 합계, 부가세 별도</p>
+</section>
+
+<section class="sec" id="s2">
+  <p class="no"><b>2</b>월별 흐름</p>
+  <h2>딥라떼 메뉴 검색은 10월에 5월의 다섯 배까지 올랐고, <br class="d">11월에도 네 배 선을 지켰습니다</h2>
+  <div class="body"><div class="tw cw"><svg viewBox="0 0 1040 400" class="chart" role="img" aria-label="월별 운영비와 딥라떼 메뉴 월 검색량">
+<rect x="53.4" y="128.8" width="76" height="201.2" rx="2" class="cb"/>
+<text x="91.4" y="320" class="cv">700</text>
+<text x="91.4" y="360" class="cm">5월</text>
+<text x="91.4" y="386" class="ct">컵빙수</text>
+<rect x="196.3" y="186.2" width="76" height="143.8" rx="2" class="cb"/>
+<text x="234.3" y="320" class="cv">500</text>
+<text x="234.3" y="360" class="cm">6월</text>
+<text x="234.3" y="386" class="ct">딥라떼</text>
+<rect x="339.1" y="186.2" width="76" height="143.8" rx="2" class="cb"/>
+<text x="377.1" y="320" class="cv">500</text>
+<text x="377.1" y="360" class="cm">7월</text>
+<text x="377.1" y="386" class="ct">딥라떼</text>
+<rect x="482.0" y="186.2" width="76" height="143.8" rx="2" class="cb"/>
+<text x="520.0" y="320" class="cv">500</text>
+<text x="520.0" y="360" class="cm">8월</text>
+<text x="520.0" y="386" class="ct">딥라떼</text>
+<rect x="624.9" y="128.8" width="76" height="201.2" rx="2" class="cb"/>
+<text x="662.9" y="320" class="cv">700</text>
+<text x="662.9" y="360" class="cm">9월</text>
+<text x="662.9" y="386" class="ct">오트 · 쑥임자</text>
+<rect x="767.7" y="186.2" width="76" height="143.8" rx="2" class="cb"/>
+<text x="805.7" y="320" class="cv">500</text>
+<text x="805.7" y="360" class="cm">10월</text>
+<text x="805.7" y="386" class="ct">오트 딥라떼</text>
+<rect x="910.6" y="128.8" width="76" height="201.2" rx="2" class="cb"/>
+<text x="948.6" y="320" class="cv">700</text>
+<text x="948.6" y="360" class="cm">11월</text>
+<text x="948.6" y="386" class="ct">버터스카치</text>
+<polyline class="cl" fill="none" stroke-width="3.5" stroke-linejoin="round" points="91.4,285.0 234.3,255.0 377.1,195.5 520.0,279.4 662.9,147.5 805.7,101.7 948.6,150.0"/>
+<circle cx="91.4" cy="285.0" r="7" class="cp" stroke-width="3.5"/>
+<text x="91.4" y="267.0" class="lv">180</text>
+<circle cx="234.3" cy="255.0" r="7" class="cp" stroke-width="3.5"/>
+<text x="234.3" y="237.0" class="lv">300</text>
+<circle cx="377.1" cy="195.5" r="7" class="cp" stroke-width="3.5"/>
+<text x="377.1" y="177.5" class="lv">538</text>
+<circle cx="520.0" cy="279.4" r="7" class="cp" stroke-width="3.5"/>
+<text x="520.0" y="261.4" class="lv">202</text>
+<circle cx="662.9" cy="147.5" r="7" class="cp" stroke-width="3.5"/>
+<text x="662.9" y="129.5" class="lv">730</text>
+<circle cx="805.7" cy="101.7" r="7" class="cp" stroke-width="3.5"/>
+<text x="805.7" y="83.7" class="lv">913</text>
+<circle cx="948.6" cy="150.0" r="7" class="cp" stroke-width="3.5"/>
+<text x="948.6" y="132.0" class="lv">720</text>
+</svg></div>
+    <div class="lg"><i class="lb"></i> 월 운영비(만원)<i class="ll"></i> '댄싱컵 딥라떼'·'오트 딥라떼' 월 검색량 합(주별 측정 월평균)</div>
+  </div>
+  <div class="body tw">
+  <table>
+    <thead><tr><th>구간</th><th>한 일</th><th class="n">운영비</th><th class="n">광고 클릭</th><th class="n">메뉴 검색</th><th class="n">'댄싱컵' 검색</th></tr></thead>
+    <tbody>
+      <tr><td class="it">5월<span>기반</span></td><td>채널 3개 운영 시작<br>여름 컵빙수 캠페인<br>딥라떼 이름 확정</td><td class="n">700</td><td class="n">2,021</td><td class="n">180</td><td class="n">13,800</td></tr>
+      <tr><td class="it">6~8월<span>딥라떼</span></td><td>인플루언서 매달 7명<br>블로그 체험단 시작<br>인플루언서 광고가 릴스 지면으로</td><td class="n">1,500</td><td class="n">22,252</td><td class="n">300→<b>538</b></td><td class="n">14,000→15,175</td></tr>
+      <tr><td class="it">9~10월<span>오트 딥라떼</span></td><td>오트 딥라떼 출시<br>가을 신메뉴 쑥임자<br>위닝 소재 재집행 시작</td><td class="n">1,200</td><td class="n">25,720</td><td class="n">730→<b>913</b></td><td class="n"><b>15,835</b>→14,373</td></tr>
+      <tr><td class="it">11월<span>버터스카치</span></td><td>겨울 신메뉴 버터스카치<br>실사 촬영 릴스<br>「를」 공식 X 인용</td><td class="n">700</td><td class="n">8,781</td><td class="n">720</td><td class="n">12,303</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="lead"><b>메뉴 검색은 두 번 모두 메뉴를 민 둘째 달에 가장 높았습니다(7월 딥라떼 · 10월 오트 딥라떼).</b></p>
+  <p class="lead">운영비는 매달 500만, 신메뉴 달에 200만을 더했습니다.<br>광고 클릭 단가는 5~6월 148~176원에서 7월 이후 65~115원으로 내려왔습니다.</p>
+  <p class="note">메뉴 검색 · '댄싱컵' 검색 = 그 달 주별 측정값의 평균 · 9월 다섯째 주와 10월 첫째 주는 앞 주 값이 그대로 옮겨져 있어 평균에서 뺐습니다 · 광고 클릭 = 메타 계정 단위 월별 · 6~8월 · 9~10월 칸은 구간 합계</p>
+</section>
+
+<section class="sec" id="s3">
+  <p class="no"><b>3</b>액션별 성과</p>
+  <h2>공식 계정과 인플루언서가 만든 영상을 광고로 넓히고, <br class="d">체험단이 검색 결과를 채웠습니다</h2>
+  <p class="lead">자체 릴스와 인플루언서 영상은 매달 메타 광고 소재로 다시 썼습니다.<br>광고로 메뉴를 본 사람이 '댄싱컵+메뉴'로 검색하면 체험단 후기가 나오게 맞췄습니다.</p>
+  <div class="body rows">
+    <div><div><h3>공식 계정 · 인스타 릴스와 자체 광고 소재</h3><p>신메뉴 출시 릴스 · 유행 포맷 · 11월부터 실사 촬영</p><p class="kp">움직인 지표 · 인스타 팔로워</p></div>
+      <div class="nums"><div><b>3,000</b><span>인스타 팔로워 · 5월 2,490에서</span></div><div><b>25건</b><span>공식 릴스(5~11월)</span></div><div><b>26,746</b><span>자체 소재 광고 클릭 <span class="nw">· 클릭당 106원</span></span></div></div></div>
+    <div><div><h3>인플루언서 · 매달 섭외해 광고로 다시 집행</h3><p>메뉴마다 인플루언서 영상을 원본과 별도 광고 게시물로 집행</p><p class="kp">움직인 지표 · 메뉴 검색</p></div>
+      <div class="nums"><div><b>45명</b><span>인플루언서(5~11월)</span></div><div><b>27,434</b><span>인플루언서 소재 광고 클릭 <span class="nw">· 클릭당 98원</span></span></div><div><b>8~10%</b><span>7 · 8월 인플루언서 광고 클릭률</span></div></div></div>
+    <div><div><h3>매장 검색 · 블로그 체험단</h3><p>매장당 20명 모집 · '댄싱컵+메뉴' 지정 키워드 후기</p><p class="kp">움직인 지표 · 메뉴 검색 결과</p></div>
+      <div class="nums"><div><b>230건</b><span>후기 · 13개 매장</span></div><div><b>29/30</b><span>'댄싱컵 딥라떼' 블로그 상위 30</span></div><div><b>30/30</b><span>'라떼 맛집 댄싱컵' 블로그 상위 30</span></div></div></div>
+    <div><div><h3>대화 채널 · X와 스레드</h3><p>기업 말투 없는 운영 · 이벤트 · 손님이 먼저 꺼낸 「를」 인용</p><p class="kp">움직인 지표 · 팔로워와 대화</p></div>
+      <div class="nums"><div><b>0→678</b><span>X 팔로워</span></div><div><b>+539</b><span>6 · 7월 X 팔로워 증가</span></div><div><b>6회</b><span>X 이벤트(9~11월)</span></div></div></div>
+  </div>
+  <div class="body tw">
+  <table class="tt">
+    <thead><tr><th></th><th>클릭 상위 소재</th><th>집행</th><th class="n">노출</th><th class="n">클릭</th><th class="n">클릭률</th><th class="n">클릭당</th></tr></thead>
+    <tbody><tr><td class="th"><img src="images/meta_creatives/aug_may.jpg" alt="메이 광고 소재" width="56" height="76"></td><td class="it">메이<span>인플루언서 · 딥라떼</span></td><td>8월 → 10월 위닝</td><td class="n">136,437</td><td class="n"><b>11,409</b></td><td class="n">8.36%</td><td class="n">51원</td></tr><tr><td class="th"><img src="images/meta_creatives/sep_oat2.jpg" alt="오트 딥라떼 2 광고 소재" width="56" height="76"></td><td class="it">오트 딥라떼 2<span>자체 · 오트 딥라떼</span></td><td>9월 → 10 · 11월 위닝</td><td class="n">152,154</td><td class="n"><b>9,293</b></td><td class="n">6.11%</td><td class="n">87원</td></tr><tr><td class="th"><img src="images/meta_creatives/jul_matgungi.jpg" alt="맛궁이 광고 소재" width="56" height="76"></td><td class="it">맛궁이<span>인플루언서 · 딥라떼</span></td><td>7월 → 10월 위닝</td><td class="n">58,945</td><td class="n"><b>5,997</b></td><td class="n">10.17%</td><td class="n">57원</td></tr><tr><td class="th"><img src="images/meta_creatives/oct_self3.jpg" alt="화면 속으로 광고 소재" width="56" height="76"></td><td class="it">화면 속으로<span>자체 · 오트 딥라떼</span></td><td>10월 → 11월 위닝</td><td class="n">63,671</td><td class="n"><b>4,844</b></td><td class="n">7.61%</td><td class="n">73원</td></tr><tr><td class="th"><img src="images/meta_creatives/aug_self_daily.jpg" alt="데일리 릴스 광고 소재" width="56" height="76"></td><td class="it">데일리 릴스<span>자체 · 딥라떼</span></td><td>8월 → 10월 위닝</td><td class="n">42,214</td><td class="n"><b>2,942</b></td><td class="n">6.97%</td><td class="n">90원</td></tr></tbody>
+  </table>
+  </div>
+  <p class="note">소재 클릭 = 첫 집행과 위닝 재집행 합산 · 위닝 = 지난달 클릭 상위 소재를 다음 달 첫 주에 다시 집행한 세트 · 인플루언서 광고 클릭률 = 7월 9.68%, 8월 7.97%(회차 최종치) · X 6 · 7월 = 월간 보고서 월말 확인치(5월 말 8명에서 7월 말 547명)</p>
+</section>
+
+<section class="sec" id="s4">
+  <p class="no"><b>4</b>메뉴별 결산</p>
+  <h2>메뉴 다섯 개를 차례로 띄우며 <br class="d">광고비 574만으로 클릭 5.9만 건을 받았습니다. <br class="d">1건당 98원입니다</h2>
+  <div class="body tw">
+  <table>
+    <thead><tr><th>메뉴</th><th class="n">운영비(만원)</th><th class="n">광고 집행(만원)</th><th class="n">클릭당</th><th class="n">인플루언서</th><th>대표 성과</th></tr></thead>
+    <tbody>
+      <tr><td class="it">컵빙수<span>5월 · 여름 캠페인</span></td><td class="n">700</td><td class="n">30.0</td><td class="n">148원</td><td class="n">3명</td><td>'댄싱컵 컵빙수' 검색 0에서 <b>400</b>(6월 첫 주)</td></tr>
+      <tr><td class="it">딥라떼<span>6~8월</span></td><td class="n">1,500</td><td class="n">219.7</td><td class="n"><b>89원</b></td><td class="n">21명</td><td>'댄싱컵 딥라떼' 검색 180에서 <b>630</b>(7월) · 인플루언서 광고 클릭률 <b>9.68%</b>(7월)</td></tr>
+      <tr><td class="it">오트 딥라떼<span>9~11월</span></td><td class="n">1,500</td><td class="n">209.8</td><td class="n">103원</td><td class="n">15명</td><td>'댄싱컵 오트딥라떼' 검색 20에서 <b>220</b>(10월) · 블로그 상위 30 <b>30/30</b></td></tr>
+      <tr><td class="it">쑥임자<span>9월 · 가을 신메뉴</span></td><td class="n">200</td><td class="n">54.9</td><td class="n">131원</td><td class="n">3명</td><td>'댄싱컵 흑임자라떼' 90 · '댄싱컵 쑥라떼' 70(10월 둘째 주)</td></tr>
+      <tr><td class="it">버터스카치<span>11월 · 겨울 신메뉴</span></td><td class="n">200</td><td class="n">40.0</td><td class="n">145원</td><td class="n">3명</td><td>'댄싱컵 버터스카치라떼' 40에서 <b>130</b>(12월 첫 주)</td></tr>
+      <tr><td class="it">위닝 재집행<span>10~11월</span></td><td class="n">·</td><td class="n">20.0</td><td class="n"><b>43원</b></td><td class="n">·</td><td>지난달 클릭 상위 소재를 다시 집행 · 10월 34원 · 11월 59원</td></tr>
+      <tr class="sum"><td>합계</td><td class="n">4,100</td><td class="n">574.3</td><td class="n">98원</td><td class="n">45명</td><td>클릭 58,774 · 도달 481,545명</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="note">운영비는 부가세 별도 · 컵빙수 칸은 5월 리테이너 500 포함, 딥라떼 · 오트 딥라떼 칸은 그 기간 리테이너 합계(채널 운영 · 체험단 · 광고 포함) · 9월 캠페인은 소재 이름으로 오트 딥라떼와 쑥임자를 나눴습니다 · 11월 인플루언서 광고(12/1~12/11 집행, 74.9만)는 결산 기간 밖이라 11월 보고서에 따로 정리 · 검색량은 메뉴별 '댄싱컵+메뉴' 검색어의 주별 측정값</p>
+</section>
+
+<section class="sec" id="s5">
+  <p class="no"><b>5</b>올해 확인된 것</p>
+  <h2>메뉴 다섯 개에서 반복된 패턴 네 가지가 <br class="d">2027 운영의 기준이 됩니다</h2>
+  <div class="body ins">
+    <div><div class="ix">01</div><div><h3>지난달 잘 된 소재를 다시 돌리면 <br class="d">가장 싸게 클릭을 받습니다</h3>
+      <table>
+        <thead><tr><th>광고 소재 · 5~11월</th><th class="n">클릭</th><th class="n">클릭당</th><th class="n">클릭률</th></tr></thead>
+        <tbody>
+          <tr><td>위닝 재집행(10 · 11월)</td><td class="n">4,594</td><td class="n"><b>43원</b></td><td class="n"><b>9.39%</b></td></tr>
+          <tr><td>인플루언서 소재 첫 집행</td><td class="n">27,434</td><td class="n">98원</td><td class="n">5.91%</td></tr>
+          <tr><td>자체 소재 첫 집행</td><td class="n">26,746</td><td class="n">106원</td><td class="n">6.01%</td></tr>
+        </tbody>
+      </table>
+      <p>위닝 예산은 회차마다 10만으로 작았습니다.<br>10월 34원 · 11월 59원, 두 번 모두 그달 캠페인 중 가장 낮았습니다.</p>
+      <p class="nx">매달 첫 주 위닝 재집행을 기본으로 고정</p></div></div>
+    <div><div class="ix">02</div><div><h3>인플루언서 광고는 릴스 지면으로 옮겨질 때 <br class="d">클릭률이 두 배가 넘습니다</h3>
+      <p>세트 설정이 같은 회차끼리 비교했습니다. 7 · 8월은 집행 2~4일차에 메타가 노출의 89~97%를 릴스로 옮겨 클릭률 <b>9.68%</b> · <b>7.97%</b>가 나왔고, 9월은 스토리 비중이 65~79%에 머물러 <b>3.73%</b>였습니다. 첫날은 네 회차 모두 스토리 50% 안팎으로 비슷했습니다.</p>
+      <p class="nx">첫날 지면 비중을 보고 2~3일차에 소재와 예산 배분을 조정</p></div></div>
+    <div><div class="ix">03</div><div><h3>검색은 메뉴 이름으로 남았고, <br class="d">'댄싱컵'을 붙여야 댄싱컵 글이 나옵니다</h3>
+      <p>'딥라떼'만 검색하면 10월 말 이후 올라온 <br class="d">다른 커피 브랜드의 딥라떼 메뉴 후기가 상위를 채웁니다.</p>
+      <table>
+        <thead><tr><th>네이버 블로그 검색어 · 12/14</th><th class="n">상위 30 중 댄싱컵 글</th></tr></thead>
+        <tbody><tr><td>'딥라떼'</td><td class="n">0개</td></tr><tr><td>'오트 딥라떼'</td><td class="n">2개</td></tr><tr><td>'댄싱컵 딥라떼'</td><td class="n"><b>29개</b></td></tr><tr><td>'댄싱컵 오트 딥라떼'</td><td class="n"><b>30개</b></td></tr><tr><td>'라떼 맛집 댄싱컵'</td><td class="n"><b>30개</b></td></tr></tbody>
+      </table>
+      <p class="nx">메뉴 이름 앞에 '댄싱컵'을 붙여 콘텐츠 · 광고 · 체험단 키워드를 통일</p></div></div>
+    <div><div class="ix">04</div><div><h3>'댄싱컵' 검색은 9월이 가장 높았고, <br class="d">11월엔 5월보다 낮습니다</h3>
+      <table>
+        <thead><tr><th>월 검색량</th><th class="n">5월</th><th class="n">9월</th><th class="n">11월</th></tr></thead>
+        <tbody>
+          <tr><td>'댄싱컵'</td><td class="n">13,800</td><td class="n"><b>15,835</b></td><td class="n"><b>12,303</b></td></tr>
+          <tr><td>'댄싱컵 라떼'</td><td class="n">—</td><td class="n">355</td><td class="n">77</td></tr>
+          <tr><td>'댄싱컵 딥라떼'</td><td class="n">180</td><td class="n">695</td><td class="n">530</td></tr>
+        </tbody>
+      </table>
+      <p>광고 집행이 가장 많았던 10월(136만)에도 '댄싱컵' 검색은 내려갔습니다.</p>
+      <p class="nx">브랜드를 이야기할 계기를 따로 마련(6장)</p></div></div>
+  </div>
+  <p class="note">월 검색량 = 그 달 주별 측정값의 평균 · '댄싱컵 라떼'는 8월 둘째 주부터 측정 · 블로그 검색 = 네이버 블로그 탭 관련도순 상위 30(12/14) · 클릭 · 클릭당 · 클릭률 = 메타 광고 단위 5/1~11/30 합산</p>
+</section>
+
+<div class="part"><p>2부</p><h2>2027 전략</h2></div>
+
+<section class="sec" id="s6">
+  <p class="no"><b>6</b>2027 그림</p>
+  <p class="vision"><em>"라떼 맛집, 댄싱컵."</em><br>메뉴 이름보다 브랜드로 먼저 찾는 라떼 맛집</p>
+  <p class="lead">2026년에 딥라떼라는 메뉴 이름을 띄웠다면, 2027년엔 그 메뉴를 '댄싱컵'으로 찾게 합니다.<br>상반기는 안 A로 운영하고, 7~9월에 안 B를 더할지는 6월에 정하는 순서를 추천합니다.</p>
+  <div class="path">
+    <div class="on"><p class="ol">1~6월<span>안 A · 추천</span></p><div><h3>브랜드를 말할 이유를 늘린다</h3>
+      <dl>
+        <div><dt>하는 일</dt><dd>X · 스레드에서 손님이 먼저 꺼낸 이야기(「를」 같은)를 받아 키우고, 위드런 팬 계정과 함께 만들 틀을 세우고, 매달 릴스 중 1건은 메뉴가 아닌 공감형으로</dd></div>
+        <div><dt>2026 근거</dt><dd>X 팔로워 0에서 678 · 「를」은 이용자 화제글(스레드 조회 18만)에서 시작해 공식 X 인용까지 · 스레드 반응이 X보다 큼(11월)</dd></div>
+        <div><dt>비용</dt><dd>월 리테이너 안에서 구성 조정</dd></div>
+        <div><dt>주의할 점</dt><dd>반응이 쌓이는 데 시간이 걸려 한 달 단위로는 숫자가 작게 보임</dd></div>
+      </dl></div></div>
+    <div class="gate"><p class="ol">6월<span>판단</span></p><div><h3>상반기에 반응이 확인된 이야기가 있는가</h3>
+      <ul><li><b>있으면</b> 7~9월에 안 B를 더함</li><li><b>없으면</b> 안 A만 이어 감</li></ul></div></div>
+    <div><p class="ol">7~9월<span>안 B · 6월 판단에 따라</span></p><div><h3>한 번 크게 띄운다</h3>
+      <dl>
+        <div><dt>하는 일</dt><dd>상반기에 확인된 이야기 하나를 PPL 같은 큰 캠페인으로 키움</dd></div>
+        <div><dt>2026 근거</dt><dd>'댄싱컵' 검색 최고 9월 16,140 · PPL 같은 큰 캠페인은 2026년 초에 검토했다가 라떼 맛집에 집중(11/24 위드런)</dd></div>
+        <div><dt>비용</dt><dd>리테이너와 별도 예산</dd></div>
+        <div><dt>주의할 점</dt><dd>다음 달로 이어질 이야기가 없으면 캠페인이 끝난 뒤 검색이 다시 내려감</dd></div>
+      </dl></div></div>
+  </div>
+  <div class="sub">
+    <h3>어느 안이든 이어 가는 운영</h3>
+    <div class="layers">
+      <div><h3>메뉴 운영</h3><p>분기마다 라떼 메뉴 하나를 주인공으로(위드런 신메뉴 일정에 맞춤), 자체 실사 릴스와 인플루언서, <b>매달 첫 주 위닝 재집행</b>, 메뉴 이름 앞에 항상 '댄싱컵'</p><div class="lp">운영<b>상시</b></div></div>
+      <div><h3>매장 검색</h3><p>블로그 체험단을 '댄싱컵+메뉴' 키워드로 운영하고, 후기가 없는 새 매장부터 배정</p><div class="lp">운영<b>새 매장 우선</b></div></div>
+      <div class="new"><h3>가맹 광고</h3><p>예비 점주 전용 광고로 조건이 맞는 문의를 모으고, 통화 결과를 기록해 문의 1건당 비용을 매달 낮춥니다(7장)</p><div class="lp">운영<b>2월 테스트 시작</b></div></div>
+    </div>
+  </div>
+  <div class="body tw">
+  <table>
+    <thead><tr><th>2027에 매달 볼 숫자</th><th>2026 기준값</th><th>측정</th></tr></thead>
+    <tbody>
+      <tr><td class="it">'댄싱컵' 월 검색량</td><td>11월 12,160 · 최고 16,140(9월)</td><td>공유 시트 대시보드 주별</td></tr>
+      <tr><td class="it">'댄싱컵 딥라떼' 월 검색량</td><td>11월 490 · 최고 840(9월)</td><td>같은 대시보드</td></tr>
+      <tr><td class="it">가맹 조건 충족 문의 1건당 비용</td><td>2월 테스트 뒤 첫 측정</td><td>통화 결과 시트</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="note">2027 목표 숫자와 금액은 연간 마케팅 플랜과 견적에서 함께 결정</p>
+</section>
+
+<section class="sec" id="s7">
+  <p class="no"><b>7</b>가맹 광고 전략</p>
+  <h2>문의 건수가 아니라 '조건이 맞는 문의'를 세고, <br class="d">그 1건당 비용을 매달 낮춥니다</h2>
+  <p class="lead">근거는 가맹 모집 광고 리서치북<span class="nw">(2026-12-04,</span> <span class="nw">메타 광고 400건 ·</span> <span class="nw">광고주 196곳 직접 수집)입니다.</span><br>예산과 유효 문의 기준은 12월 미팅에서 정합니다.</p>
+  <div class="sub">
+    <h3>지금의 가맹 광고에서 건수만 늘어나는 이유</h3>
+    <ul class="list">
+      <li>대행사가 파는 것은 <b>문의 건수와 건당 단가</b>입니다.</li>
+      <li>광고주 31%가 피드 안 간편 양식을 써서 제출은 쉽고, 통화하면 <b>10건 중 9건 부재</b>라는 대행사 직원 글이 있습니다.</li>
+      <li>광고 문구 46%가 가맹비 면제 · 지원금, 35%가 매출 숫자라 혜택에 끌린 사람이 먼저 손을 듭니다.</li>
+      <li>통화 결과가 광고 쪽으로 돌아오지 않으면, 어떤 문의가 진짜였는지 모른 채 건수만 늘어납니다.</li>
+    </ul>
+  </div>
+  <div class="sub">
+    <h3>댄싱컵은 이렇게 다르게 합니다</h3>
+    <ul class="list">
+      <li><b>1건의 정의부터 바꿉니다.</b> 통화 연결과 조건 충족(희망 지역 · 창업 시기 · 점포 보유)을 셉니다.</li>
+      <li><b>낮은 창업비를 먼저 보여줍니다.</b> 부담금 6,460만원, 저가 커피 13개 브랜드 중 두 번째로 낮습니다.</li>
+      <li><b>혜택 대신 증거를 씁니다.</b> 라떼 맛집 반응, 공시 숫자, 점주 이야기로 메시지 3종을 비교합니다.</li>
+      <li><b>2026 광고를 본 사람에게 먼저 보입니다.</b> 2026 광고 노출의 40% 이상이 서울 · 경기였습니다.</li>
+      <li><b>통화 결과를 한 시트에 모읍니다.</b> 위드런 영업팀이 통화 당일 체크하면, 히즈가 매주 소재 · 지역 · 양식을 조정합니다.</li>
+    </ul>
+  </div>
+  <div class="sub">
+    <h3>우리가 세는 1건, 4단계</h3>
+    <div class="funnel"><div><span>1단계</span>양식 제출</div><div><span>2단계</span>통화 연결</div><div class="on"><span>3단계 · 핵심 지표</span>조건 충족</div><div><span>4단계</span>상담 예약</div></div>
+  </div>
+  <div class="body tw">
+  <table class="nar">
+    <thead><tr><th>시기</th><th>하는 일</th></tr></thead>
+    <tbody>
+      <tr><td class="it">12월<span>방향 확정</span></td><td>예산 · 유효 문의 기준 결정<br>확장 지역 · 영업 동선 확인</td></tr>
+      <tr><td class="it">1월<span>준비</span></td><td>양식 · 자동 문자 · 결과 시트 세팅<br>소재 3종 제작 · 숫자 문구 법무 검수<br>리타겟 대상 생성</td></tr>
+      <tr><td class="it">2월<span>1차 테스트</span></td><td>메타와 네이버 검색으로 1~2주 메시지 3종 비교<br>3~4주 지역 2갈래 비교 · 주 1회 결과 회신</td></tr>
+      <tr><td class="it">3월<span>확대 판단</span></td><td>조건 충족 비율이 높은 조합에 예산 집중<br>검색 · 박람회 병행 여부 결정</td></tr>
+      <tr><td class="it">4월<span>운영안 확정</span></td><td>테스트 결과로 월 운영 시작</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="note">부담금 = 공정거래위원회 가맹사업 정보공개서 2025년 기준 공시 합계(댄싱컵 2026-07-23 등록본) · 노출 지역 = 2026 메타 광고 계정 5/1~11/30(경기 22.0% · 서울 18.4%) · 가맹점 분포 = 같은 정보공개서(부산 66곳 · 수도권 12곳) · 광고 숫자 문구는 공시 숫자만, 위드런 법무 검수 후 사용</p>
+</section>
+
+<section class="sec" id="s8">
+  <p class="no"><b>8</b>2027 연간 캘린더</p>
+  <h2>2026년에 검색이 움직인 시기에 맞춰 <br class="d">미리 배치합니다</h2>
+  <p class="lead">위드런 신메뉴 일정이 정해지면 그 달에 출시 캠페인을 얹습니다.</p>
+  <div class="body cal">
+    <div><p>1~3월</p><h3>겨울 라떼 · 가맹 광고</h3><ul><li class="f">가맹 광고 준비(1월) · 테스트(2월)</li><li>가맹 광고 확대 판단(3월)</li><li class="f">X · 스레드 · 팬 계정 틀 세팅</li></ul></div>
+    <div><p>4~6월</p><h3>여름 신메뉴 준비</h3><ul><li class="f">여름 신메뉴 출시(2026은 5/12)</li><li>가맹 광고 운영안 시작(4월)</li><li class="f">6월 안 B 여부 결정</li></ul></div>
+    <div><p>7~9월</p><h3>성수기</h3><ul><li class="f">'댄싱컵' 검색이 가장 높았던 시기</li><li>안 B 진행 시 큰 캠페인</li><li class="f">가을 신메뉴(2026은 9/15)</li></ul></div>
+    <div><p>10~12월</p><h3>겨울 신메뉴 · 결산</h3><ul><li class="f">겨울 신메뉴(2026은 11/18)</li><li>2027 결산 · 2028 플랜</li></ul></div>
+  </div>
+</section>
+
+<section class="sec next">
+  <p class="no">다음 순서</p>
+  <h2>2027년은 1년 단위 마케팅 플랜으로 움직입니다</h2>
+  <ol>
+    <li><b>12월 중순 미팅.</b> 2026 결산 공유, 2027 방향(안 A · 안 B)과 가맹 광고 예산 · 기준 합의</li>
+    <li><b>미팅 뒤.</b> 위드런 2027 계획(신메뉴 일정 포함)을 받아 연간 마케팅 플랜과 견적 전달</li>
+    <li><b>1월.</b> 가맹 광고 양식 · 결과 시트 · 소재 3종 준비, 2월 테스트 시작</li>
+  </ol>
+</section>
+
+<footer class="foot"><b>BRANDRISE</b> · 댄싱컵 × 브랜드라이즈 · 2026 연간 운영 보고서 · 2027 운영 전략<br>
+검색량 · 팔로워 = [위드런x히즈] 댄싱컵 마스터시트 대시보드(5W2~11W4) · 광고 = Meta Marketing API 실측(5/1~11/30, 12/3 조회) · 블로그 검색 = 네이버 블로그 탭(12/14) · 인플루언서 · 체험단 = 5~11월 월간 보고서 · 운영비 = 월별 확정 견적 합계 · 가맹 광고 근거 = 브랜드라이즈 가맹 모집 광고 리서치북(2026-12-04) · 위드런 발언 = 11/24 월간 미팅</footer>
+
+</div>
+</body>
+</html>
