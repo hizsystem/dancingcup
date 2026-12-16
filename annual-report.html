@@ -100,6 +100,8 @@ td.it{font-weight:700;white-space:nowrap}
 td.it span{display:block;font-weight:400;color:var(--sub);font-size:var(--fs-cap)}
 tr.sum td{background:var(--plate);font-weight:700}
 tr.sum td:first-child{padding-left:12px}
+tr.hl td{font-weight:700}
+tr.hl td.it{color:var(--accent)}
 .tw{overflow-x:auto;-webkit-overflow-scrolling:touch}
 .tt td{vertical-align:middle}
 .tt td:nth-child(3){white-space:nowrap}
@@ -121,6 +123,7 @@ tr.sum td:first-child{padding-left:12px}
 .ins p{margin-top:var(--s2);max-width:var(--measure)}
 .ins .nx{margin-top:var(--s2);font-weight:700}
 .ins .nx::before{content:'2027년엔 ';color:var(--accent)}
+.ins .list{margin-top:var(--s2)}
 .ins table{margin-top:var(--s3);max-width:var(--measure)}
 
 .vision{background:var(--dark);color:var(--on-dark);border-radius:2px;padding:var(--s5);font-size:clamp(26px,3.2vw,38px);font-weight:900;letter-spacing:-.03em;line-height:1.4;-webkit-print-color-adjust:exact;print-color-adjust:exact}
@@ -141,6 +144,16 @@ tr.sum td:first-child{padding-left:12px}
 table.nar{max-width:760px}
 .sub .layers{margin-top:var(--s2);border-top:1px solid var(--ink)}
 
+.sub .kpis{border-top:1px solid var(--ink);margin-top:var(--s2)}
+.sub .sp{margin-bottom:var(--s2);color:var(--sub);max-width:var(--measure)}
+.sub .path{margin-top:var(--s2)}
+.why{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:var(--s5);border-top:1px solid var(--ink);margin-top:var(--s2)}
+.why>div{display:grid;grid-template-columns:128px minmax(0,1fr);gap:var(--s3);align-items:baseline;padding:var(--s3) 0;border-bottom:1px solid var(--line)}
+.why b{font-size:32px;font-weight:800;letter-spacing:-.03em;line-height:1.2;color:var(--accent);white-space:nowrap}
+.why b small{font-size:.55em}
+.why p{font-size:var(--fs-small);line-height:1.6;color:var(--sub)}
+.why strong{display:block;font-size:var(--fs-body);color:var(--ink)}
+
 .steps{display:grid;grid-template-columns:repeat(3,1fr);margin-top:var(--s5);border-top:1px solid var(--line)}
 .steps div{padding:var(--s3) var(--s3) var(--s3) 0;border-bottom:1px solid var(--line)}
 .steps div+div{padding-left:var(--s3);border-left:1px solid var(--line)}
@@ -153,7 +166,7 @@ table.nar{max-width:760px}
 .layers>div{display:grid;grid-template-columns:180px minmax(0,1fr) 170px;gap:var(--s3);padding:var(--s3) 0;border-bottom:1px solid var(--line);align-items:baseline}
 .layers .lp{text-align:right;font-size:var(--fs-small);color:var(--sub)}
 .layers .lp b{display:block;color:var(--ink);font-size:var(--fs-body)}
-.layers .new h3::after{content:'새로 추가';font-size:var(--fs-cap);font-weight:700;color:var(--accent);margin-left:8px}
+.layers .new h3::after{content:'새로 추가';font-size:var(--fs-cap);font-weight:700;color:var(--accent);margin-left:8px;display:inline-block;white-space:nowrap}
 
 .list{max-width:var(--measure);padding-left:1.2em}
 .list li{margin-top:var(--s1)}
@@ -208,6 +221,10 @@ table.nar{max-width:760px}
   .path>div{grid-template-columns:1fr;gap:var(--s2);padding:var(--s3) var(--s2)}
   .path dl{grid-template-columns:1fr}
   .path .gate ul{flex-direction:column}
+  .ins td .nw{white-space:normal}
+  .why{grid-template-columns:1fr}
+  .why>div{grid-template-columns:104px minmax(0,1fr);gap:var(--s2)}
+  .why b{font-size:26px}
   .steps,.cal{grid-template-columns:1fr}
   .steps div+div,.cal>div+div{padding-left:0;border-left:0}
   .steps div,.cal>div{padding-left:0}
@@ -237,12 +254,12 @@ table.nar{max-width:760px}
 <header class="hero">
   <p class="who">댄싱컵 × 브랜드라이즈</p>
   <h1>2026 연간 운영 보고서<br><span>2027 운영 전략</span></h1>
-  <p class="lead">4월 킥오프부터 11월까지의 결과를 숫자로 정리하고, 2027년 방향을 두 가지 안으로 그렸습니다.</p>
+  <p class="lead">4월 킥오프부터 11월까지의 결과와 <br class="d">2027년 '라떼 맛집 댄싱컵'을 넓히는 방향을 담았습니다.</p>
   <dl class="meta">
     <div><dt>수신</dt><dd>(주)위드런 · 댄싱컵</dd></div>
     <div><dt>결산 기간</dt><dd>2026.4.15~11.30</dd></div>
     <div><dt>작성</dt><dd>브랜드라이즈 by HIZ</dd></div>
-    <div><dt>기준일</dt><dd>2026.12.14</dd></div>
+    <div><dt>기준일</dt><dd>2026.12.16</dd></div>
   </dl>
   <nav class="toc"><a href="#s1"><b>1</b>한눈에</a><a href="#s2"><b>2</b>월별 흐름</a><a href="#s3"><b>3</b>액션별 성과</a><a href="#s4"><b>4</b>메뉴별 결산</a><a href="#s5"><b>5</b>올해 확인된 것</a><a href="#s6"><b>6</b>2027 그림</a><a href="#s7"><b>7</b>가맹 광고 전략</a><a href="#s8"><b>8</b>2027 캘린더</a></nav>
 </header>
@@ -389,7 +406,7 @@ table.nar{max-width:760px}
 
 <section class="sec" id="s5">
   <p class="no"><b>5</b>올해 확인된 것</p>
-  <h2>메뉴 다섯 개에서 반복된 패턴 네 가지가 <br class="d">2027 운영의 기준이 됩니다</h2>
+  <h2>메뉴 다섯 개에서 반복된 패턴 다섯 가지가 <br class="d">2027 운영의 기준이 됩니다</h2>
   <div class="body ins">
     <div><div class="ix">01</div><div><h3>지난달 잘 된 소재를 다시 돌리면 <br class="d">가장 싸게 클릭을 받습니다</h3>
       <table>
@@ -400,19 +417,32 @@ table.nar{max-width:760px}
           <tr><td>자체 소재 첫 집행</td><td class="n">26,746</td><td class="n">106원</td><td class="n">6.01%</td></tr>
         </tbody>
       </table>
-      <p>위닝 예산은 회차마다 10만으로 작았습니다.<br>10월 34원 · 11월 59원, 두 번 모두 그달 캠페인 중 가장 낮았습니다.</p>
+      <p>위닝 예산은 회차마다 10만으로 작았습니다.<br>10월 34원 · 11월 59원, 두 번 모두 그달 캠페인 중 가장 낮았습니다.<br>12월은 예산을 20만으로 늘려도 클릭당 37원입니다(12/16 집행 중).</p>
       <p class="nx">매달 첫 주 위닝 재집행을 기본으로 고정</p></div></div>
     <div><div class="ix">02</div><div><h3>인플루언서 광고는 릴스 지면으로 옮겨질 때 <br class="d">클릭률이 두 배가 넘습니다</h3>
       <p>세트 설정이 같은 회차끼리 비교했습니다. 7 · 8월은 집행 2~4일차에 메타가 노출의 89~97%를 릴스로 옮겨 클릭률 <b>9.68%</b> · <b>7.97%</b>가 나왔고, 9월은 스토리 비중이 65~79%에 머물러 <b>3.73%</b>였습니다. 첫날은 네 회차 모두 스토리 50% 안팎으로 비슷했습니다.</p>
       <p class="nx">첫날 지면 비중을 보고 2~3일차에 소재와 예산 배분을 조정</p></div></div>
-    <div><div class="ix">03</div><div><h3>검색은 메뉴 이름으로 남았고, <br class="d">'댄싱컵'을 붙여야 댄싱컵 글이 나옵니다</h3>
+    <div><div class="ix">03</div><div><h3>인플루언서 영상은 첫 3초가 광고 성과를, <br class="d">계정이 조회수를 갈랐습니다</h3>
+      <table>
+        <thead><tr><th>구분</th><th>잘된 쪽의 특징</th><th>숫자</th></tr></thead>
+        <tbody>
+          <tr><td class="it">광고 클릭률</td><td>첫 3초 안에 컵이 크게 보이고, '이거 꼭 사드세요' 같은 권유나 경험담 한 줄로 시작</td><td><span class="nw">3초 시청률 40% 이상 6편 <b>7.3%</b></span><br>그 외 23편 4.4%</td></tr>
+          <tr><td class="it">오가닉 조회</td><td>평소 조회가 나오는 계정이 다음 영상에서도 잘 나옴</td><td><span class="nw">두 번 함께한 5명 중 <b>4명</b>이</span><br>두 번째도 3.7만 회 이상</td></tr>
+        </tbody>
+      </table>
+      <ul class="list">
+        <li>광고 클릭률은 팔로워 수와 관계가 없었습니다.</li>
+        <li>조회 2만 회를 넘긴 비율은 팔로워 1만 이상이 높았습니다.<br>1만 이상 27건 중 <b>15건</b> · 1만 미만 14건 중 3건</li>
+      </ul>
+      <p class="nx">조회용과 광고용을 나눠 섭외하고, 첫 3초 가이드를 한 명씩 따로 작성</p></div></div>
+    <div><div class="ix">04</div><div><h3>검색은 메뉴 이름으로 남았고, <br class="d">'댄싱컵'을 붙여야 댄싱컵 글이 나옵니다</h3>
       <p>'딥라떼'만 검색하면 10월 말 이후 올라온 <br class="d">다른 커피 브랜드의 딥라떼 메뉴 후기가 상위를 채웁니다.</p>
       <table>
         <thead><tr><th>네이버 블로그 검색어 · 12/14</th><th class="n">상위 30 중 댄싱컵 글</th></tr></thead>
         <tbody><tr><td>'딥라떼'</td><td class="n">0개</td></tr><tr><td>'오트 딥라떼'</td><td class="n">2개</td></tr><tr><td>'댄싱컵 딥라떼'</td><td class="n"><b>29개</b></td></tr><tr><td>'댄싱컵 오트 딥라떼'</td><td class="n"><b>30개</b></td></tr><tr><td>'라떼 맛집 댄싱컵'</td><td class="n"><b>30개</b></td></tr></tbody>
       </table>
       <p class="nx">메뉴 이름 앞에 '댄싱컵'을 붙여 콘텐츠 · 광고 · 체험단 키워드를 통일</p></div></div>
-    <div><div class="ix">04</div><div><h3>'댄싱컵' 검색은 9월이 가장 높았고, <br class="d">11월엔 5월보다 낮습니다</h3>
+    <div><div class="ix">05</div><div><h3>'댄싱컵' 검색은 9월이 가장 높았고, <br class="d">11월엔 5월보다 낮습니다</h3>
       <table>
         <thead><tr><th>월 검색량</th><th class="n">5월</th><th class="n">9월</th><th class="n">11월</th></tr></thead>
         <tbody>
@@ -424,37 +454,88 @@ table.nar{max-width:760px}
       <p>광고 집행이 가장 많았던 10월(136만)에도 '댄싱컵' 검색은 내려갔습니다.</p>
       <p class="nx">브랜드를 이야기할 계기를 따로 마련(6장)</p></div></div>
   </div>
-  <p class="note">월 검색량 = 그 달 주별 측정값의 평균 · '댄싱컵 라떼'는 8월 둘째 주부터 측정 · 블로그 검색 = 네이버 블로그 탭 관련도순 상위 30(12/14) · 클릭 · 클릭당 · 클릭률 = 메타 광고 단위 5/1~11/30 합산</p>
+  <p class="note">월 검색량 = 그 달 주별 측정값의 평균 · '댄싱컵 라떼'는 8월 둘째 주부터 측정 · 블로그 검색 = 네이버 블로그 탭 관련도순 상위 30(12/14) · 클릭 · 클릭당 · 클릭률 = 메타 광고 단위 5/1~11/30 합산 · 인플루언서 영상 클릭률 = 광고 노출 1,000회 이상 29편의 중앙값, 3초 시청률 = 3초 재생 ÷ 노출 · 조회 = 공유 시트에 조회수가 있는 41건</p>
 </section>
 
 <div class="part"><p>2부</p><h2>2027 전략</h2></div>
 
 <section class="sec" id="s6">
   <p class="no"><b>6</b>2027 그림</p>
-  <p class="vision"><em>"라떼 맛집, 댄싱컵."</em><br>메뉴 이름보다 브랜드로 먼저 찾는 라떼 맛집</p>
-  <p class="lead">2026년에 딥라떼라는 메뉴 이름을 띄웠다면, 2027년엔 그 메뉴를 '댄싱컵'으로 찾게 합니다.<br>상반기는 안 A로 운영하고, 7~9월에 안 B를 더할지는 6월에 정하는 순서를 추천합니다.</p>
-  <div class="path">
-    <div class="on"><p class="ol">1~6월<span>안 A · 추천</span></p><div><h3>브랜드를 말할 이유를 늘린다</h3>
-      <dl>
-        <div><dt>하는 일</dt><dd>X · 스레드에서 손님이 먼저 꺼낸 이야기(「를」 같은)를 받아 키우고, 위드런 팬 계정과 함께 만들 틀을 세우고, 매달 릴스 중 1건은 메뉴가 아닌 공감형으로</dd></div>
-        <div><dt>2026 근거</dt><dd>X 팔로워 0에서 678 · 「를」은 이용자 화제글(스레드 조회 18만)에서 시작해 공식 X 인용까지 · 스레드 반응이 X보다 큼(11월)</dd></div>
-        <div><dt>비용</dt><dd>월 리테이너 안에서 구성 조정</dd></div>
-        <div><dt>주의할 점</dt><dd>반응이 쌓이는 데 시간이 걸려 한 달 단위로는 숫자가 작게 보임</dd></div>
-      </dl></div></div>
-    <div class="gate"><p class="ol">6월<span>판단</span></p><div><h3>상반기에 반응이 확인된 이야기가 있는가</h3>
-      <ul><li><b>있으면</b> 7~9월에 안 B를 더함</li><li><b>없으면</b> 안 A만 이어 감</li></ul></div></div>
-    <div><p class="ol">7~9월<span>안 B · 6월 판단에 따라</span></p><div><h3>한 번 크게 띄운다</h3>
-      <dl>
-        <div><dt>하는 일</dt><dd>상반기에 확인된 이야기 하나를 PPL 같은 큰 캠페인으로 키움</dd></div>
-        <div><dt>2026 근거</dt><dd>'댄싱컵' 검색 최고 9월 16,140 · PPL 같은 큰 캠페인은 2026년 초에 검토했다가 라떼 맛집에 집중(11/24 위드런)</dd></div>
-        <div><dt>비용</dt><dd>리테이너와 별도 예산</dd></div>
-        <div><dt>주의할 점</dt><dd>다음 달로 이어질 이야기가 없으면 캠페인이 끝난 뒤 검색이 다시 내려감</dd></div>
-      </dl></div></div>
+  <p class="vision"><em>"라떼 맛집, 댄싱컵."</em><br>딥라떼로 시작한 이야기를 차차라떼로 넓힙니다</p>
+  <p class="lead">2026년에는 딥라떼로 '라떼 맛있는 카페'라는 이야기를 꺼내고 알렸습니다.<br>2027년에는 같은 이야기를 차차라떼로 이어 가는 방향을 제안합니다.</p>
+  <div class="sub">
+    <h3>딥라떼로 얻은 라떼 맛집의 근거</h3>
+    <div class="kpis k3">
+      <div class="kpi"><div class="v">2.7<small>배</small></div><div class="k">'댄싱컵 딥라떼' 월 검색량</div><div class="d"><span class="nw">5월 180</span> <span class="nw">→ 11월 490</span></div></div>
+      <div class="kpi"><div class="v">230<small>건</small></div><div class="k">'댄싱컵' 이름으로 쌓인 후기</div><div class="d"><span class="nw">블로그 체험단 · 13개 매장</span></div></div>
+      <div class="kpi"><div class="v">30<small>/30</small></div><div class="k">'라떼 맛집 댄싱컵' 블로그 상위</div><div class="d"><span class="nw">30개 모두 댄싱컵 글</span></div></div>
+    </div>
   </div>
   <div class="sub">
-    <h3>어느 안이든 이어 가는 운영</h3>
+    <h3>2027년에 '딥라떼'를 앞세우기 어려운 이유</h3>
+    <p class="sp">우지커피에 이어 올 하반기 컴포즈커피와 빽다방이 비슷한 메뉴를 냈습니다. <br class="d">'딥라떼'만 알리면 검색한 손님은 다른 브랜드 글을 먼저 봅니다.</p>
+    <div class="tw">
+    <table>
+      <thead><tr><th>브랜드</th><th>메뉴</th><th>출시</th><th class="n">브랜드+메뉴 월 검색량</th><th class="n">'딥라떼' 블로그 상위 30</th></tr></thead>
+      <tbody><tr><td class="it">빽다방</td><td>딥크림라떼</td><td>2026년 11월</td><td class="n">16,220</td><td class="n">1개</td></tr><tr><td class="it">컴포즈커피</td><td>클래식 딥라떼</td><td>2026년 10월</td><td class="n">5,110</td><td class="n">19개</td></tr><tr><td class="it">우지커피</td><td>딥 카페라떼</td><td>2022년 1월</td><td class="n">1,990</td><td class="n">12개</td></tr><tr class="hl"><td class="it">댄싱컵</td><td>딥라떼</td><td>2026년 메인 메뉴</td><td class="n">480</td><td class="n">0개</td></tr></tbody>
+    </table>
+    </div>
+  </div>
+  <div class="sub">
+    <h3>다음 이야기로 차차라떼를 고른 이유</h3>
+    <div class="why">
+      <div><b>230</b><p><strong>이미 찾는 손님</strong>올해 광고에 한 번도 넣지 않았는데 나온 '댄싱컵 차차라떼' 월 검색량</p></div>
+      <div><b>11<small>/30</small></b><p><strong>겹치지 않는 이름</strong>'차차라떼' 블로그 상위 30 중 댄싱컵 글. 다른 저가 커피 브랜드는 0개</p></div>
+      <div><b>과일 향</b><p><strong>딥라떼와 다른 맛</strong>열대과일 향이 나는 원두. "커피인데 왜 과일 맛이 나지?"라는 첫맛이 이야깃거리</p></div>
+      <div><b>판매 중</b><p><strong>매장 부담이 적은 메뉴</strong>지금 메뉴판에 있어 새 재료와 공정을 늘리지 않음</p></div>
+    </div>
+  </div>
+  <div class="sub">
+    <h3>딥라떼로 쌓은 것은 '댄싱컵 라떼'로 이어집니다</h3>
+    <p class="sp">딥라떼 하나로 알린 라떼 맛집에 다른 맛의 라떼를 더합니다.</p>
+    <div class="tw">
+    <table>
+      <thead><tr><th>댄싱컵 라떼</th><th>손님에게 하는 말</th><th>2027년 역할</th></tr></thead>
+      <tbody>
+        <tr class="hl"><td class="it">차차라떼</td><td>과일 향이 나는 라떼</td><td>새 릴스 · 인플루언서 · 체험단을 모으는 메인</td></tr>
+        <tr><td class="it">딥라떼</td><td>진한 라떼</td><td>매장 인기 메뉴. 쌓인 후기와 반응 좋은 광고를 계속 활용</td></tr>
+        <tr><td class="it">오트 딥라떼</td><td>고소한 라떼</td><td>위닝 광고 유지(12월 클릭당 37원)</td></tr>
+        <tr><td class="it">계절 신메뉴</td><td>그 계절에만 있는 라떼</td><td>출시 달에 모아서 알림</td></tr>
+      </tbody>
+    </table>
+    </div>
+  </div>
+  <div class="sub">
+    <h3>작게 시험하고, 반응을 보고 옮깁니다</h3>
+  <div class="path">
+    <div class="on"><p class="ol">1~2월<span>시험</span></p><div><h3>차차라떼 릴스를 딥라떼 릴스와 비교</h3>
+      <dl>
+        <div><dt>하는 일</dt><dd>두 메뉴 릴스를 같은 조건으로 광고하고, 딥라떼 위닝 광고는 그대로 유지</dd></div>
+        <div><dt>보는 것</dt><dd>3초 시청률 · 클릭률 · '댄싱컵 차차라떼' 검색량</dd></div>
+      </dl></div></div>
+    <div class="gate"><p class="ol">3월<span>판단</span></p><div><h3>차차라떼가 딥라떼만큼 반응을 얻는가</h3>
+      <ul><li><b>그렇다면</b> 새 제작을 차차라떼로 모음</li><li><b>아니라면</b> 첫맛 · 취향 등 말을 바꿔 한 번 더 시험</li></ul></div></div>
+    <div><p class="ol">3~6월<span>집중</span></p><div><h3>'댄싱컵 차차라떼'로 검색하게 만든다</h3>
+      <dl>
+        <div><dt>하는 일</dt><dd>릴스 · 인플루언서 · 체험단 키워드를 '댄싱컵 차차라떼'로 통일</dd></div>
+        <div><dt>콘텐츠</dt><dd>"오늘은 어떤 라떼?" 딥라떼와 차차라떼를 나란히 놓고 고르는 영상</dd></div>
+      </dl></div></div>
+    <div><p class="ol">7~9월<span>6월에 결정</span></p><div><h3>반응이 확인되면 한 번 크게 띄운다</h3>
+      <dl>
+        <div><dt>하는 일</dt><dd>상반기에 확인된 차차라떼 이야기를 PPL 같은 큰 캠페인으로 키움</dd></div>
+        <div><dt>2026 근거</dt><dd>'댄싱컵' 검색이 가장 높았던 시기(9월 16,140)</dd></div>
+        <div><dt>비용</dt><dd>리테이너와 별도 예산</dd></div>
+        <div><dt>주의할 점</dt><dd>다음 달로 이어질 이야기가 없으면 캠페인 뒤 검색이 다시 내려감</dd></div>
+      </dl></div></div>
+  </div>
+  </div>
+  <div class="sub">
+    <h3>차차라떼와 함께 이어 가는 운영</h3>
     <div class="layers">
-      <div><h3>메뉴 운영</h3><p>분기마다 라떼 메뉴 하나를 주인공으로(위드런 신메뉴 일정에 맞춤), 자체 실사 릴스와 인플루언서, <b>매달 첫 주 위닝 재집행</b>, 메뉴 이름 앞에 항상 '댄싱컵'</p><div class="lp">운영<b>상시</b></div></div>
+      <div class="new"><h3>캐릭터 시리즈</h3><p>펭귄 점장과 알바가 나오는 자체 제작 애니메이션. 라떼를 권하고 고르는 이야기가 다음 편으로 이어짐</p><div class="lp">첫 편<b>12월 공개 예정</b></div></div>
+      <div><h3>인플루언서</h3><p>첫 3초가 강한 사람을 찾고, 공통 가이드 대신 <b>한 명씩 맞춘 가이드</b>를 전달. 신메뉴가 있는 달은 라떼와 디저트로 인원을 나눔</p><div class="lp">12월부터<b>맞춤 가이드</b></div></div>
+      <div><h3>위닝 재집행</h3><p>반응이 확인된 소재를 매달 첫 주에 다시 집행. 예산을 10만에서 20만으로 늘린 12월에도 단가 유지</p><div class="lp">제안<b>예산 단계적 확대</b></div></div>
+      <div><h3>X · 스레드</h3><p>두 채널 공동 이벤트에 스레드 전용 이벤트를 더하고, 「를」처럼 손님이 먼저 꺼낸 이야기를 이어받음</p><div class="lp">월 4건<b>공동 2 · 스레드 2</b></div></div>
       <div><h3>매장 검색</h3><p>블로그 체험단을 '댄싱컵+메뉴' 키워드로 운영하고, 후기가 없는 새 매장부터 배정</p><div class="lp">운영<b>새 매장 우선</b></div></div>
       <div class="new"><h3>가맹 광고</h3><p>예비 점주 전용 광고로 조건이 맞는 문의를 모으고, 통화 결과를 기록해 문의 1건당 비용을 매달 낮춥니다(7장)</p><div class="lp">운영<b>2월 테스트 시작</b></div></div>
     </div>
@@ -464,12 +545,14 @@ table.nar{max-width:760px}
     <thead><tr><th>2027에 매달 볼 숫자</th><th>2026 기준값</th><th>측정</th></tr></thead>
     <tbody>
       <tr><td class="it">'댄싱컵' 월 검색량</td><td>11월 12,160 · 최고 16,140(9월)</td><td>공유 시트 대시보드 주별</td></tr>
+      <tr><td class="it">'댄싱컵 라떼' 월 검색량</td><td>11월 70 · 최고 500(8월)</td><td>같은 대시보드</td></tr>
+      <tr><td class="it">'댄싱컵 차차라떼' 월 검색량</td><td>12월 230</td><td>1월부터 같은 대시보드에 추가</td></tr>
       <tr><td class="it">'댄싱컵 딥라떼' 월 검색량</td><td>11월 490 · 최고 840(9월)</td><td>같은 대시보드</td></tr>
       <tr><td class="it">가맹 조건 충족 문의 1건당 비용</td><td>2월 테스트 뒤 첫 측정</td><td>통화 결과 시트</td></tr>
     </tbody>
   </table>
   </div>
-  <p class="note">2027 목표 숫자와 금액은 연간 마케팅 플랜과 견적에서 함께 결정</p>
+  <p class="note">월 검색량 = 네이버 최근 30일 PC+모바일(12/16), 표의 검색어는 빽다방 딥크림라떼 · 컴포즈 딥라떼 · 우지커피 딥라떼 · 댄싱컵 딥라떼 · 블로그 상위 30 = 네이버 블로그 탭(12/16), 한 글에 여러 브랜드가 나오면 각각 셈 · 출시 시기 = <a href="https://www.dhilbo.co.kr/news/articleView.html?idxno=2431">동행일보</a> · <a href="https://www.pinpointnews.co.kr/news/articleView.html?idxno=496926">핀포인트뉴스</a> · <a href="https://www.hankyung.com/article/2026050562841">한국경제</a> · 2027 목표 숫자와 금액은 연간 마케팅 플랜과 견적에서 함께 결정</p>
 </section>
 
 <section class="sec" id="s7">
@@ -519,9 +602,9 @@ table.nar{max-width:760px}
   <h2>2026년에 검색이 움직인 시기에 맞춰 <br class="d">미리 배치합니다</h2>
   <p class="lead">위드런 신메뉴 일정이 정해지면 그 달에 출시 캠페인을 얹습니다.</p>
   <div class="body cal">
-    <div><p>1~3월</p><h3>겨울 라떼 · 가맹 광고</h3><ul><li class="f">가맹 광고 준비(1월) · 테스트(2월)</li><li>가맹 광고 확대 판단(3월)</li><li class="f">X · 스레드 · 팬 계정 틀 세팅</li></ul></div>
-    <div><p>4~6월</p><h3>여름 신메뉴 준비</h3><ul><li class="f">여름 신메뉴 출시(2026은 5/12)</li><li>가맹 광고 운영안 시작(4월)</li><li class="f">6월 안 B 여부 결정</li></ul></div>
-    <div><p>7~9월</p><h3>성수기</h3><ul><li class="f">'댄싱컵' 검색이 가장 높았던 시기</li><li>안 B 진행 시 큰 캠페인</li><li class="f">가을 신메뉴(2026은 9/15)</li></ul></div>
+    <div><p>1~3월</p><h3>차차라떼 시험 · 가맹 광고</h3><ul><li class="f">차차라떼 릴스 시험(1~2월) · 판단(3월)</li><li>가맹 광고 준비(1월) · 테스트(2월)</li><li>가맹 광고 확대 판단(3월)</li></ul></div>
+    <div><p>4~6월</p><h3>차차라떼 집중 · 여름 신메뉴</h3><ul><li class="f">'댄싱컵 차차라떼' 인플루언서 · 체험단</li><li>여름 신메뉴 출시(2026은 5/12)</li><li>큰 캠페인 여부 결정(6월)</li></ul></div>
+    <div><p>7~9월</p><h3>성수기</h3><ul><li class="f">'댄싱컵' 검색이 가장 높았던 시기</li><li>차차라떼 큰 캠페인(6월 결정에 따라)</li><li>가을 신메뉴(2026은 9/15)</li></ul></div>
     <div><p>10~12월</p><h3>겨울 신메뉴 · 결산</h3><ul><li class="f">겨울 신메뉴(2026은 11/18)</li><li>2027 결산 · 2028 플랜</li></ul></div>
   </div>
 </section>
@@ -530,14 +613,15 @@ table.nar{max-width:760px}
   <p class="no">다음 순서</p>
   <h2>2027년은 1년 단위 마케팅 플랜으로 움직입니다</h2>
   <ol>
-    <li><b>12월 중순 미팅.</b> 2026 결산 공유, 2027 방향(안 A · 안 B)과 가맹 광고 예산 · 기준 합의</li>
+    <li><b>12월 중순 미팅.</b> 2026 결산 공유, 2027 메인을 차차라떼로 넓히는 방향과 가맹 광고 예산 · 기준 합의</li>
+    <li><b>함께 확인할 것.</b> 차차 원두의 2027년 공급 계획, 차차라떼 판매량과 취급 매장</li>
     <li><b>미팅 뒤.</b> 위드런 2027 계획(신메뉴 일정 포함)을 받아 연간 마케팅 플랜과 견적 전달</li>
     <li><b>1월.</b> 가맹 광고 양식 · 결과 시트 · 소재 3종 준비, 2월 테스트 시작</li>
   </ol>
 </section>
 
 <footer class="foot"><b>BRANDRISE</b> · 댄싱컵 × 브랜드라이즈 · 2026 연간 운영 보고서 · 2027 운영 전략<br>
-검색량 · 팔로워 = [위드런x히즈] 댄싱컵 마스터시트 대시보드(5W2~11W4) · 광고 = Meta Marketing API 실측(5/1~11/30, 12/3 조회) · 블로그 검색 = 네이버 블로그 탭(12/14) · 인플루언서 · 체험단 = 5~11월 월간 보고서 · 운영비 = 월별 확정 견적 합계 · 가맹 광고 근거 = 브랜드라이즈 가맹 모집 광고 리서치북(2026-12-04) · 위드런 발언 = 11/24 월간 미팅</footer>
+검색량 · 팔로워 = [위드런x히즈] 댄싱컵 마스터시트 대시보드(5W2~11W4) · 광고 = Meta Marketing API 실측(5/1~11/30, 12/3 조회) · 블로그 검색 = 네이버 블로그 탭(12/14, 딥라떼 경쟁 · 차차라떼는 12/16) · 인플루언서 · 체험단 = 5~11월 월간 보고서 · 운영비 = 월별 확정 견적 합계 · 가맹 광고 근거 = 브랜드라이즈 가맹 모집 광고 리서치북(2026-12-04) · 위드런 발언 = 11/24 월간 미팅</footer>
 
 </div>
 </body>
